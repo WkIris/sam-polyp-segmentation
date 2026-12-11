@@ -1,0 +1,11 @@
+{
+  "grouped_split_version": "kvasir_grouped_v1",
+  "split_counts": {
+    "train": 700,
+    "val": 150
+  },
+  "original_split_hashes": {
+    "train": "be1b2e75e329a58ed9084b446f5a1ee8dd78ae63ab7eccc8515d2c85d283e8e3",
+    "val": "bc235a15ecd4ec056407d2d244b96e25f5ef50ade7c062755f8954798527d4f3"
+  }
+}

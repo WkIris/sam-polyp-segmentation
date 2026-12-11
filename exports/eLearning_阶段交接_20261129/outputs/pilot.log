@@ -1,0 +1,46 @@
+waiting_for_official_sam
+checkpoints/sam_vit_b_01ec64.pth: OK
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.920s
+
+OK
+DEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/lightning_utilities-0.14.0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330
+DEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/dill-0.3.9-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330
+DEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/looseversion-1.3.0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330
+DEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/opt_einsum-3.4.0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330
+DEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/lightning_thunder-0.2.2.dev0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330
+DEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/nvfuser-0.2.26a0+c5e1555-py3.12-linux-x86_64.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330
+E1 epoch 1 1/20 loss=0.29628
+Smoke epoch 1 mean loss 0.232196
+E1 epoch 2 1/20 loss=0.49076
+Smoke epoch 2 mean loss 0.146469
+E1 epoch 3 1/20 loss=0.05497
+Smoke epoch 3 mean loss 0.122536
+E1 epoch 1 1/700 loss=0.09439
+E1 epoch 1 100/700 loss=0.42092
+E1 epoch 1 200/700 loss=0.31535
+E1 epoch 1 300/700 loss=0.30369
+E1 epoch 1 400/700 loss=0.28777
+E1 epoch 1 500/700 loss=0.27470
+E1 epoch 1 600/700 loss=0.26686
+E1 epoch 1 700/700 loss=0.26474
+{"epoch": 1, "train_loss": 0.26473939290802395, "train_seconds": 82.4467654004693, "total_seconds": 85.53197290748358, "peak_allocated_mib": 2385, "exact_dice": 0.8841593570453099, "exact_iou": 0.8101352949304067, "jitter_dice": 0.8711345198552293, "jitter_iou": 0.790565039587795}
+E2 epoch 1 1/700 loss=0.15550
+E2 epoch 1 100/700 loss=0.35276
+E2 epoch 1 200/700 loss=0.29874
+E2 epoch 1 300/700 loss=0.30723
+E2 epoch 1 400/700 loss=0.30366
+E2 epoch 1 500/700 loss=0.30490
+E2 epoch 1 600/700 loss=0.30198
+E2 epoch 1 700/700 loss=0.29635
+{"epoch": 1, "train_loss": 0.2963481900574906, "train_seconds": 20.36234289035201, "total_seconds": 23.361743040382862, "peak_allocated_mib": 517, "exact_dice": 0.8927735013641344, "exact_iou": 0.8264456235084968, "jitter_dice": 0.8797226803983741, "jitter_iou": 0.8084287011865948}
+E3 epoch 1 1/700 loss=0.15550
+E3 epoch 1 100/700 loss=0.30968
+E3 epoch 1 200/700 loss=0.25757
+E3 epoch 1 300/700 loss=0.28493
+E3 epoch 1 400/700 loss=0.27959
+E3 epoch 1 500/700 loss=0.27687
+E3 epoch 1 600/700 loss=0.26858
+E3 epoch 1 700/700 loss=0.26498
+{"epoch": 1, "train_loss": 0.2649832730261343, "train_seconds": 124.30894461274147, "total_seconds": 138.77889163047075, "peak_allocated_mib": 8673, "exact_dice": 0.8848628742130791, "exact_iou": 0.8169514519784898, "jitter_dice": 0.8848256893873359, "jitter_iou": 0.81618097415524}

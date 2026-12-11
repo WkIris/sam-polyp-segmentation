@@ -1,0 +1,212 @@
+[
+  {
+    "epoch": 1,
+    "train_seconds": 284.66,
+    "peak_gpu_gib": 3.977,
+    "kvasir_loss": 0.13104087544605136,
+    "coco_mask_kd": 0.3670195242452125,
+    "coco_feat_kd": 0.010080402607563883,
+    "metrics": {
+      "COCO/exact": {
+        "n": 100,
+        "dice_pct": 81.33813296730744,
+        "iou_pct": 71.80388571775087
+      },
+      "COCO_small/exact": {
+        "n": 42,
+        "dice_pct": 79.25486562857121,
+        "iou_pct": 68.77245886825821
+      },
+      "COCO/jitter": {
+        "n": 100,
+        "dice_pct": 80.45104872470493,
+        "iou_pct": 70.57976451086745
+      },
+      "COCO_small/jitter": {
+        "n": 42,
+        "dice_pct": 78.38221615177548,
+        "iou_pct": 67.50381077176833
+      },
+      "COCO/point1": {
+        "n": 100,
+        "dice_pct": 52.81780763115338,
+        "iou_pct": 41.90031820671522
+      },
+      "COCO_small/point1": {
+        "n": 42,
+        "dice_pct": 44.22898946664891,
+        "iou_pct": 34.01908998860439
+      },
+      "Kvasir/exact": {
+        "n": 150,
+        "dice_pct": 93.72924193039903,
+        "iou_pct": 88.85774579175441,
+        "boundary_iou_pct": 67.3240726087213
+      },
+      "Kvasir/jitter": {
+        "n": 150,
+        "dice_pct": 93.41932128347477,
+        "iou_pct": 88.31000888742281,
+        "boundary_iou_pct": 66.02870400292059
+      },
+      "Kvasir/loose15": {
+        "n": 150,
+        "dice_pct": 91.34977624416365,
+        "iou_pct": 85.21605247498965,
+        "boundary_iou_pct": 61.35888540324325
+      },
+      "Kvasir/loose30": {
+        "n": 150,
+        "dice_pct": 88.22623669585441,
+        "iou_pct": 80.70445181674806,
+        "boundary_iou_pct": 55.88872242273711
+      },
+      "Kvasir/point1": {
+        "n": 150,
+        "dice_pct": 72.98336390802422,
+        "iou_pct": 62.07778437736885,
+        "boundary_iou_pct": 36.481227161143735
+      }
+    }
+  },
+  {
+    "epoch": 2,
+    "train_seconds": 283.59,
+    "peak_gpu_gib": 3.977,
+    "kvasir_loss": 0.12931152465354118,
+    "coco_mask_kd": 0.2904296821697305,
+    "coco_feat_kd": 0.009979623578644048,
+    "metrics": {
+      "COCO/exact": {
+        "n": 100,
+        "dice_pct": 82.66065059323199,
+        "iou_pct": 73.48942132886867
+      },
+      "COCO_small/exact": {
+        "n": 42,
+        "dice_pct": 81.11060677365856,
+        "iou_pct": 70.97945103021466
+      },
+      "COCO/jitter": {
+        "n": 100,
+        "dice_pct": 81.21478122346004,
+        "iou_pct": 71.77730990583106
+      },
+      "COCO_small/jitter": {
+        "n": 42,
+        "dice_pct": 79.60453933185336,
+        "iou_pct": 69.55276439260565
+      },
+      "COCO/point1": {
+        "n": 100,
+        "dice_pct": 53.47663775117003,
+        "iou_pct": 42.46991153607872
+      },
+      "COCO_small/point1": {
+        "n": 42,
+        "dice_pct": 46.4021817047155,
+        "iou_pct": 36.059781053515664
+      },
+      "Kvasir/exact": {
+        "n": 150,
+        "dice_pct": 93.80348645340271,
+        "iou_pct": 88.96470970654084,
+        "boundary_iou_pct": 67.37615934946955
+      },
+      "Kvasir/jitter": {
+        "n": 150,
+        "dice_pct": 93.67543124650783,
+        "iou_pct": 88.70956587483629,
+        "boundary_iou_pct": 66.48104546395878
+      },
+      "Kvasir/loose15": {
+        "n": 150,
+        "dice_pct": 91.26689369804738,
+        "iou_pct": 85.10815631130717,
+        "boundary_iou_pct": 61.1533422328059
+      },
+      "Kvasir/loose30": {
+        "n": 150,
+        "dice_pct": 87.75649421210842,
+        "iou_pct": 80.05624136464569,
+        "boundary_iou_pct": 55.06720646045006
+      },
+      "Kvasir/point1": {
+        "n": 150,
+        "dice_pct": 72.75135826715726,
+        "iou_pct": 61.66529842403901,
+        "boundary_iou_pct": 35.872747402184295
+      }
+    }
+  },
+  {
+    "epoch": 3,
+    "train_seconds": 283.3,
+    "peak_gpu_gib": 3.977,
+    "kvasir_loss": 0.12406248497111456,
+    "coco_mask_kd": 0.2582043311496576,
+    "coco_feat_kd": 0.009593752851554503,
+    "metrics": {
+      "COCO/exact": {
+        "n": 100,
+        "dice_pct": 83.37137278729739,
+        "iou_pct": 74.54633232400522
+      },
+      "COCO_small/exact": {
+        "n": 42,
+        "dice_pct": 81.45429539886817,
+        "iou_pct": 71.72045338930387
+      },
+      "COCO/jitter": {
+        "n": 100,
+        "dice_pct": 82.26766250903043,
+        "iou_pct": 73.1562656281887
+      },
+      "COCO_small/jitter": {
+        "n": 42,
+        "dice_pct": 80.50361114758452,
+        "iou_pct": 70.53224345329764
+      },
+      "COCO/point1": {
+        "n": 100,
+        "dice_pct": 58.67973324982201,
+        "iou_pct": 47.12376181259577
+      },
+      "COCO_small/point1": {
+        "n": 42,
+        "dice_pct": 59.02998300961401,
+        "iou_pct": 47.64349409455918
+      },
+      "Kvasir/exact": {
+        "n": 150,
+        "dice_pct": 93.88405650836357,
+        "iou_pct": 89.11624210998974,
+        "boundary_iou_pct": 67.67109562522786
+      },
+      "Kvasir/jitter": {
+        "n": 150,
+        "dice_pct": 93.60032428560451,
+        "iou_pct": 88.62609418111892,
+        "boundary_iou_pct": 66.2678479965446
+      },
+      "Kvasir/loose15": {
+        "n": 150,
+        "dice_pct": 91.73375824921052,
+        "iou_pct": 85.77957150033927,
+        "boundary_iou_pct": 61.90786129553695
+      },
+      "Kvasir/loose30": {
+        "n": 150,
+        "dice_pct": 88.3799689677663,
+        "iou_pct": 80.90328831946731,
+        "boundary_iou_pct": 56.02274103262393
+      },
+      "Kvasir/point1": {
+        "n": 150,
+        "dice_pct": 63.60485607190475,
+        "iou_pct": 51.4022927295804,
+        "boundary_iou_pct": 28.672006174448878
+      }
+    }
+  }
+]

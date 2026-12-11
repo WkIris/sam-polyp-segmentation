@@ -1,0 +1,21 @@
+{
+  "sam_revision": "6fdee8f2727f4506cfbbe553e23b895e27956588",
+  "base_sha256": "ec2df62732614e57411cdcf32a23ffdf28910380d03139ee0f4fcbe91eb8c912",
+  "experiment": "E1",
+  "seed": 42,
+  "image_size": 1024,
+  "batch_size": 1,
+  "optimizer": "AdamW",
+  "weight_decay": 0.01,
+  "learning_rate": 0.0001,
+  "loss": "Dice+BCE",
+  "training_prompt": "exact",
+  "selection": "validation jitter Dice, earlier checkpoint wins ties",
+  "lora": null,
+  "precision": "bf16",
+  "activation_checkpointing": false,
+  "train_samples": 700,
+  "trainable_parameters": 4058340,
+  "train_split_sha256": "be1b2e75e329a58ed9084b446f5a1ee8dd78ae63ab7eccc8515d2c85d283e8e3",
+  "validation_prompts_sha256": "1df5677665e5e39c72268d1eefb3280d6b75035e3ee3aaa3b5e4571a1c664342"
+}

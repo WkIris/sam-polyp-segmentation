@@ -1,0 +1,80 @@
+{
+  "version": "kvasir_grouped_v1",
+  "seed": 42,
+  "counts": {
+    "train": 700,
+    "val": 150,
+    "test": 150
+  },
+  "sample_count": 1000,
+  "group_count": 970,
+  "multi_image_group_count": 21,
+  "grouped_image_count": 51,
+  "largest_group_size": 8,
+  "candidate_pairs_kept_together": 35,
+  "group_policy": "Connected components of all 35 phash<=6 candidate pairs; conservative grouping, not confirmed patient IDs.",
+  "selection_policy": "Seeded group shuffle; assign larger groups first, minimize foreground-bin squared imbalance with exact split capacities.",
+  "area_bin_edges": [
+    0,
+    0.05,
+    0.15,
+    0.3,
+    1
+  ],
+  "strata": {
+    "train": {
+      "lt5pct": 140,
+      "5to15pct": 297,
+      "15to30pct": 172,
+      "ge30pct": 91
+    },
+    "val": {
+      "lt5pct": 30,
+      "5to15pct": 63,
+      "15to30pct": 37,
+      "ge30pct": 20
+    },
+    "test": {
+      "lt5pct": 30,
+      "5to15pct": 63,
+      "15to30pct": 37,
+      "ge30pct": 20
+    }
+  },
+  "foreground_fraction_summary": {
+    "train": {
+      "mean": 0.15379318290207475,
+      "median": 0.11400724156702018,
+      "min": 0.004739268974883774,
+      "max": 0.8118197138419853
+    },
+    "val": {
+      "mean": 0.15452095811758265,
+      "median": 0.10756477090981337,
+      "min": 0.008840410525803784,
+      "max": 0.7633732216644943
+    },
+    "test": {
+      "mean": 0.1538434824362411,
+      "median": 0.11958565022744987,
+      "min": 0.00527294719758812,
+      "max": 0.6168795176634277
+    }
+  },
+  "source_hashes": {
+    "sample_inventory.csv": "bc0c452e49f548e9a27b44d3cf45bc4beeeda6796e151ce71c8d0e19da33cb15",
+    "similarity_candidates.csv": "2d7d71470c553a81c134e96e5c967a2f58f167d499c219f9514b87552a39540b"
+  },
+  "split_sha256": {
+    "train": "be1b2e75e329a58ed9084b446f5a1ee8dd78ae63ab7eccc8515d2c85d283e8e3",
+    "val": "bc235a15ecd4ec056407d2d244b96e25f5ef50ade7c062755f8954798527d4f3",
+    "test": "0e121b9c2bf7e3a786ed98c44ed97a14f600581ecb71ae4a5638701dd76cbd26"
+  },
+  "validation": {
+    "full_coverage": true,
+    "disjoint_splits": true,
+    "group_overlap_count": 0,
+    "candidate_pair_cross_split_count": 0
+  },
+  "limitations": "No verified patient/sequence IDs. Similarity screening can miss related images. This is a custom course-project split, not an official benchmark split."
+}

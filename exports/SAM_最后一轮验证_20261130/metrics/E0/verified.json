@@ -1,0 +1,37 @@
+{
+  "split_sha256": "bc235a15ecd4ec056407d2d244b96e25f5ef50ade7c062755f8954798527d4f3",
+  "prompts_sha256": "fd9b9d84021fd6466dbf622e13a027973de185997bc5da9639bbaf8d2e49e9ac",
+  "data_files_verified": 300,
+  "protocol": "sam_box_eval_v1",
+  "split": "val",
+  "sam_revision": "6fdee8f2727f4506cfbbe553e23b895e27956588",
+  "base_sha256": "ec2df62732614e57411cdcf32a23ffdf28910380d03139ee0f4fcbe91eb8c912",
+  "precision": "fp32",
+  "tf32": false,
+  "mask_passes": 1,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.9.1+cu128",
+  "cuda": "12.8",
+  "experiment": "E0",
+  "seed": null,
+  "checkpoint_epoch": null,
+  "checkpoint_sha256": "ec2df62732614e57411cdcf32a23ffdf28910380d03139ee0f4fcbe91eb8c912",
+  "masks_verified": 300,
+  "gpu_seconds_including_mask_writes": 44.967384800023865,
+  "peak_allocated_mib": 2782.2138671875,
+  "metrics_sha256": "fa386669cd6bc868101be58d9a2abc1b88bb1594e34540436f441193898ae801",
+  "summary": {
+    "exact": {
+      "count": 150,
+      "dice": 0.8062276336840054,
+      "iou": 0.7460116189506302,
+      "boundary_iou": 0.47125214583675606
+    },
+    "jitter": {
+      "count": 150,
+      "dice": 0.7922302366053918,
+      "iou": 0.7238567505224515,
+      "boundary_iou": 0.4374538266611156
+    }
+  }
+}

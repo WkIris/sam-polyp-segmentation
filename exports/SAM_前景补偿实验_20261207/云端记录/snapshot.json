@@ -1,0 +1,38 @@
+{
+  "collected_utc": "2026-12-07T10:26:18.213434+00:00",
+  "exit_code": 0,
+  "required_seeds": [
+    "42"
+  ],
+  "runs": {
+    "hard_42": {
+      "complete": true,
+      "completed_epochs": 3,
+      "epoch3_available": true,
+      "epoch3_in_package": true
+    },
+    "random_42": {
+      "complete": true,
+      "completed_epochs": 3,
+      "epoch3_available": true,
+      "epoch3_in_package": true
+    },
+    "smoke_hard": {
+      "complete": true,
+      "completed_epochs": 1,
+      "epoch3_available": false,
+      "epoch3_in_package": false
+    }
+  },
+  "scores_only": false,
+  "seed42_baseline": "reused December 2 loose model; see validation_42/summary.json for checkpoint SHA",
+  "skipped_unfinished_files": [],
+  "state": "complete",
+  "threshold_complete": true,
+  "validation": {
+    "42": {
+      "complete": true,
+      "passed": false
+    }
+  }
+}

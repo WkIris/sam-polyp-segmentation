@@ -1,0 +1,341 @@
+2026-12-07T17:50:19+08:00 start
+2026-12-07T17:50:19+08:00 threshold calibration
+control: 25/150
+control: 50/150
+control: 75/150
+control: 100/150
+control: 125/150
+control: 150/150
+loose: 25/150
+loose: 50/150
+loose: 75/150
+loose: 100/150
+loose: 125/150
+loose: 150/150
+{
+  "jitter": {
+    "folds": [
+      {
+        "heldout_fold": 0,
+        "calibration_images": 74,
+        "heldout_images": 76,
+        "selected_logit": 0.75,
+        "probability": 0.679178699175393,
+        "calibration_target_recall": 0.9260186908833745,
+        "calibration_control_recall": 0.926071906031141,
+        "edge_of_grid": false,
+        "heldout_groups": 73,
+        "heldout_control_tuned_minus_loose_recall_pp": -0.4626411800554718
+      },
+      {
+        "heldout_fold": 1,
+        "calibration_images": 76,
+        "heldout_images": 74,
+        "selected_logit": 0.550000011920929,
+        "probability": 0.6341355937765473,
+        "calibration_target_recall": 0.9332328040466557,
+        "calibration_control_recall": 0.9331920930422674,
+        "edge_of_grid": false,
+        "heldout_groups": 73,
+        "heldout_control_tuned_minus_loose_recall_pp": 0.42127837043563815
+      }
+    ],
+    "macro_metrics": {
+      "control_default": {
+        "recall": 0.9430689859249277,
+        "precision": 0.9381021196829951,
+        "dice": 0.9363669493357122,
+        "fp_per_gt": 0.07872133336772294
+      },
+      "control_tuned": {
+        "recall": 0.9294080995346389,
+        "precision": 0.9485789541827783,
+        "dice": 0.9344844292227414,
+        "fp_per_gt": 0.0644129081175206
+      },
+      "loose_default": {
+        "recall": 0.9296738415527709,
+        "precision": 0.9490801479091103,
+        "dice": 0.9349811741420481,
+        "fp_per_gt": 0.06336136292864132
+      }
+    },
+    "loose_minus_control_tuned_pp": {
+      "recall": 0.026574201813190847,
+      "precision": 0.05011937263321968,
+      "dice": 0.049674491930684184,
+      "fp_per_gt": -0.10515451888792399
+    }
+  },
+  "loose30": {
+    "folds": [
+      {
+        "heldout_fold": 0,
+        "calibration_images": 74,
+        "heldout_images": 76,
+        "selected_logit": 0.699999988079071,
+        "probability": 0.6681877695251427,
+        "calibration_target_recall": 0.9544175070983593,
+        "calibration_control_recall": 0.9542964870790179,
+        "edge_of_grid": false,
+        "heldout_groups": 73,
+        "heldout_control_tuned_minus_loose_recall_pp": -0.3259779742504272
+      },
+      {
+        "heldout_fold": 1,
+        "calibration_images": 76,
+        "heldout_images": 74,
+        "selected_logit": 0.550000011920929,
+        "probability": 0.6341355937765473,
+        "calibration_target_recall": 0.9558287899048762,
+        "calibration_control_recall": 0.9559956064106354,
+        "edge_of_grid": false,
+        "heldout_groups": 73,
+        "heldout_control_tuned_minus_loose_recall_pp": 0.25283868761871
+      }
+    ],
+    "macro_metrics": {
+      "control_default": {
+        "recall": 0.9667358004865025,
+        "precision": 0.8230687676176718,
+        "dice": 0.8743149311622264,
+        "fp_per_gt": 0.34146832732579996
+      },
+      "control_tuned": {
+        "recall": 0.9547282728430442,
+        "precision": 0.846758343877293,
+        "dice": 0.8836082748814665,
+        "fp_per_gt": 0.2778448162952778
+      },
+      "loose_default": {
+        "recall": 0.9551325570536612,
+        "precision": 0.8588311388935665,
+        "dice": 0.8920284791859007,
+        "fp_per_gt": 0.26040737547170223
+      }
+    },
+    "loose_minus_control_tuned_pp": {
+      "recall": 0.04042842106165286,
+      "precision": 1.207279501627375,
+      "dice": 0.842020430443382,
+      "fp_per_gt": -1.7437440823575519
+    }
+  }
+}
+2026-12-07T17:51:28+08:00 smoke
+PASS: 2519 original hashes; 2 absent archival metadata files; train 700 + replay 300; val 150 + 100; no overlap with historical test IDs
+E4_replay_loose_hard epoch 1/1 step 1/4 elapsed=1.6s
+E4_replay_loose_hard epoch 1/1 step 4/4 elapsed=2.4s
+{"epoch": 1, "train_loss": {"Kvasir": 0.1371866799890995, "COCO": 2.0269280709326267}, "train_seconds": 2.663608379662037, "peak_allocated_gpu_gib": 3.6116485595703125, "metrics": {"Kvasir": {"exact": {"n": 2, "dice": 0.9398523896026473, "iou": 0.8872676728736772}, "jitter": {"n": 2, "dice": 0.937544254412778, "iou": 0.8833934406601084}}, "COCO": {"exact": {"n": 2, "dice": 0.8845798791958794, "iou": 0.7937947789498917}, "jitter": {"n": 2, "dice": 0.8789232676569891, "iou": 0.7848308344133291}}}, "selected": true}
+COMPLETE: selected epoch 1; smoke_run=True; read /workspace/sam-polyp-a-20261125/outputs/e4_foreground_20261207/runs/smoke_hard/completed.json
+2026-12-07T17:51:41+08:00 train seed=42 arm=random
+PASS: 2519 original hashes; 2 absent archival metadata files; train 700 + replay 300; val 150 + 100; no overlap with historical test IDs
+Validation Kvasir: 50/150
+Validation Kvasir: 100/150
+Validation Kvasir: 150/150
+Validation COCO: 50/100
+Validation COCO: 100/100
+E4_replay_loose_random epoch 1/3 step 1/1000 elapsed=0.6s
+E4_replay_loose_random epoch 1/3 step 50/1000 elapsed=13.7s
+E4_replay_loose_random epoch 1/3 step 100/1000 elapsed=27.2s
+E4_replay_loose_random epoch 1/3 step 150/1000 elapsed=40.3s
+E4_replay_loose_random epoch 1/3 step 200/1000 elapsed=54.2s
+E4_replay_loose_random epoch 1/3 step 250/1000 elapsed=67.9s
+E4_replay_loose_random epoch 1/3 step 300/1000 elapsed=81.4s
+E4_replay_loose_random epoch 1/3 step 350/1000 elapsed=95.1s
+E4_replay_loose_random epoch 1/3 step 400/1000 elapsed=108.2s
+E4_replay_loose_random epoch 1/3 step 450/1000 elapsed=121.2s
+E4_replay_loose_random epoch 1/3 step 500/1000 elapsed=134.1s
+E4_replay_loose_random epoch 1/3 step 550/1000 elapsed=146.9s
+E4_replay_loose_random epoch 1/3 step 600/1000 elapsed=160.3s
+E4_replay_loose_random epoch 1/3 step 650/1000 elapsed=173.6s
+E4_replay_loose_random epoch 1/3 step 700/1000 elapsed=186.9s
+E4_replay_loose_random epoch 1/3 step 750/1000 elapsed=200.2s
+E4_replay_loose_random epoch 1/3 step 800/1000 elapsed=213.0s
+E4_replay_loose_random epoch 1/3 step 850/1000 elapsed=225.9s
+E4_replay_loose_random epoch 1/3 step 900/1000 elapsed=238.9s
+E4_replay_loose_random epoch 1/3 step 950/1000 elapsed=252.3s
+E4_replay_loose_random epoch 1/3 step 1000/1000 elapsed=265.7s
+Validation Kvasir: 50/150
+Validation Kvasir: 100/150
+Validation Kvasir: 150/150
+Validation COCO: 50/100
+Validation COCO: 100/100
+{"epoch": 1, "train_loss": {"Kvasir": 0.14792074294228638, "COCO": 0.3380310685435931}, "train_seconds": 265.9846858680248, "peak_allocated_gpu_gib": 3.6179733276367188, "metrics": {"Kvasir": {"exact": {"n": 150, "dice": 0.936330273415089, "iou": 0.8873897062309796}, "jitter": {"n": 150, "dice": 0.9355211223836213, "iou": 0.8851782642790802}}, "COCO": {"exact": {"n": 100, "dice": 0.8109082211076153, "iou": 0.713202545597826}, "jitter": {"n": 100, "dice": 0.8055595486058875, "iou": 0.7059122925030071}}}, "selected": true}
+E4_replay_loose_random epoch 2/3 step 1/1000 elapsed=0.3s
+E4_replay_loose_random epoch 2/3 step 50/1000 elapsed=13.2s
+E4_replay_loose_random epoch 2/3 step 100/1000 elapsed=27.0s
+E4_replay_loose_random epoch 2/3 step 150/1000 elapsed=40.2s
+E4_replay_loose_random epoch 2/3 step 200/1000 elapsed=53.4s
+E4_replay_loose_random epoch 2/3 step 250/1000 elapsed=67.2s
+E4_replay_loose_random epoch 2/3 step 300/1000 elapsed=80.4s
+E4_replay_loose_random epoch 2/3 step 350/1000 elapsed=93.8s
+E4_replay_loose_random epoch 2/3 step 400/1000 elapsed=107.2s
+E4_replay_loose_random epoch 2/3 step 450/1000 elapsed=120.2s
+E4_replay_loose_random epoch 2/3 step 500/1000 elapsed=133.9s
+E4_replay_loose_random epoch 2/3 step 550/1000 elapsed=147.1s
+E4_replay_loose_random epoch 2/3 step 600/1000 elapsed=160.2s
+E4_replay_loose_random epoch 2/3 step 650/1000 elapsed=173.7s
+E4_replay_loose_random epoch 2/3 step 700/1000 elapsed=186.8s
+E4_replay_loose_random epoch 2/3 step 750/1000 elapsed=200.4s
+E4_replay_loose_random epoch 2/3 step 800/1000 elapsed=213.7s
+E4_replay_loose_random epoch 2/3 step 850/1000 elapsed=226.9s
+E4_replay_loose_random epoch 2/3 step 900/1000 elapsed=240.5s
+E4_replay_loose_random epoch 2/3 step 950/1000 elapsed=253.6s
+E4_replay_loose_random epoch 2/3 step 1000/1000 elapsed=267.1s
+Validation Kvasir: 50/150
+Validation Kvasir: 100/150
+Validation Kvasir: 150/150
+Validation COCO: 50/100
+Validation COCO: 100/100
+{"epoch": 2, "train_loss": {"Kvasir": 0.14394075158451286, "COCO": 0.2779093578085303}, "train_seconds": 267.4780241958797, "peak_allocated_gpu_gib": 3.6179733276367188, "metrics": {"Kvasir": {"exact": {"n": 150, "dice": 0.9371469725156986, "iou": 0.8886290577824072}, "jitter": {"n": 150, "dice": 0.936130867932083, "iou": 0.8862595161587687}}, "COCO": {"exact": {"n": 100, "dice": 0.8257704627258946, "iou": 0.7329794225668425}, "jitter": {"n": 100, "dice": 0.8200630759730116, "iou": 0.7241042140725285}}}, "selected": true}
+E4_replay_loose_random epoch 3/3 step 1/1000 elapsed=0.3s
+E4_replay_loose_random epoch 3/3 step 50/1000 elapsed=13.6s
+E4_replay_loose_random epoch 3/3 step 100/1000 elapsed=26.6s
+E4_replay_loose_random epoch 3/3 step 150/1000 elapsed=39.6s
+E4_replay_loose_random epoch 3/3 step 200/1000 elapsed=52.5s
+E4_replay_loose_random epoch 3/3 step 250/1000 elapsed=65.3s
+E4_replay_loose_random epoch 3/3 step 300/1000 elapsed=78.9s
+E4_replay_loose_random epoch 3/3 step 350/1000 elapsed=92.0s
+E4_replay_loose_random epoch 3/3 step 400/1000 elapsed=105.0s
+E4_replay_loose_random epoch 3/3 step 450/1000 elapsed=118.1s
+E4_replay_loose_random epoch 3/3 step 500/1000 elapsed=131.1s
+E4_replay_loose_random epoch 3/3 step 550/1000 elapsed=144.1s
+E4_replay_loose_random epoch 3/3 step 600/1000 elapsed=157.0s
+E4_replay_loose_random epoch 3/3 step 650/1000 elapsed=170.7s
+E4_replay_loose_random epoch 3/3 step 700/1000 elapsed=184.2s
+E4_replay_loose_random epoch 3/3 step 750/1000 elapsed=197.3s
+E4_replay_loose_random epoch 3/3 step 800/1000 elapsed=211.1s
+E4_replay_loose_random epoch 3/3 step 850/1000 elapsed=224.4s
+E4_replay_loose_random epoch 3/3 step 900/1000 elapsed=237.9s
+E4_replay_loose_random epoch 3/3 step 950/1000 elapsed=251.4s
+E4_replay_loose_random epoch 3/3 step 1000/1000 elapsed=264.3s
+Validation Kvasir: 50/150
+Validation Kvasir: 100/150
+Validation Kvasir: 150/150
+Validation COCO: 50/100
+Validation COCO: 100/100
+{"epoch": 3, "train_loss": {"Kvasir": 0.13760536390489767, "COCO": 0.24569086801881593}, "train_seconds": 264.637357391417, "peak_allocated_gpu_gib": 3.6179733276367188, "metrics": {"Kvasir": {"exact": {"n": 150, "dice": 0.9381760255845198, "iou": 0.8903867060410834}, "jitter": {"n": 150, "dice": 0.936650155929345, "iou": 0.8874158847715952}}, "COCO": {"exact": {"n": 100, "dice": 0.8271731813962496, "iou": 0.7366301889991386}, "jitter": {"n": 100, "dice": 0.8211158094437389, "iou": 0.7272390341126698}}}, "selected": true}
+Validation Kvasir: 50/150
+Validation Kvasir: 100/150
+Validation Kvasir: 150/150
+Validation COCO: 50/100
+Validation COCO: 100/100
+COMPLETE: selected epoch 3; smoke_run=False; read /workspace/sam-polyp-a-20261125/outputs/e4_foreground_20261207/runs/random_42/completed.json
+2026-12-07T18:07:46+08:00 train seed=42 arm=hard
+PASS: 2519 original hashes; 2 absent archival metadata files; train 700 + replay 300; val 150 + 100; no overlap with historical test IDs
+Validation Kvasir: 50/150
+Validation Kvasir: 100/150
+Validation Kvasir: 150/150
+Validation COCO: 50/100
+Validation COCO: 100/100
+E4_replay_loose_hard epoch 1/3 step 1/1000 elapsed=0.7s
+E4_replay_loose_hard epoch 1/3 step 50/1000 elapsed=14.2s
+E4_replay_loose_hard epoch 1/3 step 100/1000 elapsed=27.4s
+E4_replay_loose_hard epoch 1/3 step 150/1000 elapsed=40.6s
+E4_replay_loose_hard epoch 1/3 step 200/1000 elapsed=54.2s
+E4_replay_loose_hard epoch 1/3 step 250/1000 elapsed=67.3s
+E4_replay_loose_hard epoch 1/3 step 300/1000 elapsed=80.8s
+E4_replay_loose_hard epoch 1/3 step 350/1000 elapsed=94.0s
+E4_replay_loose_hard epoch 1/3 step 400/1000 elapsed=107.2s
+E4_replay_loose_hard epoch 1/3 step 450/1000 elapsed=120.8s
+E4_replay_loose_hard epoch 1/3 step 500/1000 elapsed=133.7s
+E4_replay_loose_hard epoch 1/3 step 550/1000 elapsed=147.2s
+E4_replay_loose_hard epoch 1/3 step 600/1000 elapsed=160.5s
+E4_replay_loose_hard epoch 1/3 step 650/1000 elapsed=173.7s
+E4_replay_loose_hard epoch 1/3 step 700/1000 elapsed=187.2s
+E4_replay_loose_hard epoch 1/3 step 750/1000 elapsed=200.2s
+E4_replay_loose_hard epoch 1/3 step 800/1000 elapsed=213.4s
+E4_replay_loose_hard epoch 1/3 step 850/1000 elapsed=227.0s
+E4_replay_loose_hard epoch 1/3 step 900/1000 elapsed=240.1s
+E4_replay_loose_hard epoch 1/3 step 950/1000 elapsed=253.7s
+E4_replay_loose_hard epoch 1/3 step 1000/1000 elapsed=266.9s
+Validation Kvasir: 50/150
+Validation Kvasir: 100/150
+Validation Kvasir: 150/150
+Validation COCO: 50/100
+Validation COCO: 100/100
+{"epoch": 1, "train_loss": {"Kvasir": 0.18831372391432524, "COCO": 0.3386575885862112}, "train_seconds": 267.23515832051635, "peak_allocated_gpu_gib": 3.6179733276367188, "metrics": {"Kvasir": {"exact": {"n": 150, "dice": 0.9329942866803752, "iou": 0.8819263660065143}, "jitter": {"n": 150, "dice": 0.9320157133409926, "iou": 0.879326686555885}}, "COCO": {"exact": {"n": 100, "dice": 0.8102691249507391, "iou": 0.7104413062713727}, "jitter": {"n": 100, "dice": 0.8020437496078344, "iou": 0.6996972965589928}}}, "selected": true}
+E4_replay_loose_hard epoch 2/3 step 1/1000 elapsed=0.3s
+E4_replay_loose_hard epoch 2/3 step 50/1000 elapsed=13.0s
+E4_replay_loose_hard epoch 2/3 step 100/1000 elapsed=26.4s
+E4_replay_loose_hard epoch 2/3 step 150/1000 elapsed=39.4s
+E4_replay_loose_hard epoch 2/3 step 200/1000 elapsed=52.7s
+E4_replay_loose_hard epoch 2/3 step 250/1000 elapsed=66.3s
+E4_replay_loose_hard epoch 2/3 step 300/1000 elapsed=79.4s
+E4_replay_loose_hard epoch 2/3 step 350/1000 elapsed=93.2s
+E4_replay_loose_hard epoch 2/3 step 400/1000 elapsed=106.8s
+E4_replay_loose_hard epoch 2/3 step 450/1000 elapsed=120.6s
+E4_replay_loose_hard epoch 2/3 step 500/1000 elapsed=134.6s
+E4_replay_loose_hard epoch 2/3 step 550/1000 elapsed=148.4s
+E4_replay_loose_hard epoch 2/3 step 600/1000 elapsed=162.2s
+E4_replay_loose_hard epoch 2/3 step 650/1000 elapsed=175.2s
+E4_replay_loose_hard epoch 2/3 step 700/1000 elapsed=188.2s
+E4_replay_loose_hard epoch 2/3 step 750/1000 elapsed=201.2s
+E4_replay_loose_hard epoch 2/3 step 800/1000 elapsed=214.1s
+E4_replay_loose_hard epoch 2/3 step 850/1000 elapsed=227.7s
+E4_replay_loose_hard epoch 2/3 step 900/1000 elapsed=240.9s
+E4_replay_loose_hard epoch 2/3 step 950/1000 elapsed=254.2s
+E4_replay_loose_hard epoch 2/3 step 1000/1000 elapsed=268.0s
+Validation Kvasir: 50/150
+Validation Kvasir: 100/150
+Validation Kvasir: 150/150
+Validation COCO: 50/100
+Validation COCO: 100/100
+{"epoch": 2, "train_loss": {"Kvasir": 0.18134325007242816, "COCO": 0.28362693631400665}, "train_seconds": 268.3436509780586, "peak_allocated_gpu_gib": 3.6179733276367188, "metrics": {"Kvasir": {"exact": {"n": 150, "dice": 0.9334418859112246, "iou": 0.8826373563192564}, "jitter": {"n": 150, "dice": 0.9333331711091535, "iou": 0.8818992089205504}}, "COCO": {"exact": {"n": 100, "dice": 0.8222383919561598, "iou": 0.7281363816921247}, "jitter": {"n": 100, "dice": 0.8137478203819879, "iou": 0.7160969304147236}}}, "selected": true}
+E4_replay_loose_hard epoch 3/3 step 1/1000 elapsed=0.3s
+E4_replay_loose_hard epoch 3/3 step 50/1000 elapsed=13.1s
+E4_replay_loose_hard epoch 3/3 step 100/1000 elapsed=26.1s
+E4_replay_loose_hard epoch 3/3 step 150/1000 elapsed=39.7s
+E4_replay_loose_hard epoch 3/3 step 200/1000 elapsed=52.8s
+E4_replay_loose_hard epoch 3/3 step 250/1000 elapsed=66.5s
+E4_replay_loose_hard epoch 3/3 step 300/1000 elapsed=79.6s
+E4_replay_loose_hard epoch 3/3 step 350/1000 elapsed=92.9s
+E4_replay_loose_hard epoch 3/3 step 400/1000 elapsed=106.3s
+E4_replay_loose_hard epoch 3/3 step 450/1000 elapsed=119.3s
+E4_replay_loose_hard epoch 3/3 step 500/1000 elapsed=132.3s
+E4_replay_loose_hard epoch 3/3 step 550/1000 elapsed=145.2s
+E4_replay_loose_hard epoch 3/3 step 600/1000 elapsed=158.2s
+E4_replay_loose_hard epoch 3/3 step 650/1000 elapsed=171.8s
+E4_replay_loose_hard epoch 3/3 step 700/1000 elapsed=184.7s
+E4_replay_loose_hard epoch 3/3 step 750/1000 elapsed=198.2s
+E4_replay_loose_hard epoch 3/3 step 800/1000 elapsed=211.6s
+E4_replay_loose_hard epoch 3/3 step 850/1000 elapsed=224.7s
+E4_replay_loose_hard epoch 3/3 step 900/1000 elapsed=238.2s
+E4_replay_loose_hard epoch 3/3 step 950/1000 elapsed=251.3s
+E4_replay_loose_hard epoch 3/3 step 1000/1000 elapsed=264.6s
+Validation Kvasir: 50/150
+Validation Kvasir: 100/150
+Validation Kvasir: 150/150
+Validation COCO: 50/100
+Validation COCO: 100/100
+{"epoch": 3, "train_loss": {"Kvasir": 0.17427373584359884, "COCO": 0.243058688895156}, "train_seconds": 264.95715951919556, "peak_allocated_gpu_gib": 3.6179733276367188, "metrics": {"Kvasir": {"exact": {"n": 150, "dice": 0.934681910564357, "iou": 0.8842356603621359}, "jitter": {"n": 150, "dice": 0.9340546849170833, "iou": 0.8828614615225555}}, "COCO": {"exact": {"n": 100, "dice": 0.8262312753340898, "iou": 0.7337052445523218}, "jitter": {"n": 100, "dice": 0.8179602494693068, "iou": 0.7229275032102863}}}, "selected": true}
+Validation Kvasir: 50/150
+Validation Kvasir: 100/150
+Validation Kvasir: 150/150
+Validation COCO: 50/100
+Validation COCO: 100/100
+COMPLETE: selected epoch 3; smoke_run=False; read /workspace/sam-polyp-a-20261125/outputs/e4_foreground_20261207/runs/hard_42/completed.json
+2026-12-07T18:23:54+08:00 evaluation seed=42
+PASS: 2519 original hashes; 2 absent archival metadata files; train 700 + replay 300; val 150 + 100; no overlap with historical test IDs
+matched_loose Kvasir 50/150
+matched_loose Kvasir 100/150
+matched_loose Kvasir 150/150
+matched_loose COCO 50/100
+matched_loose COCO 100/100
+baseline: wrote 800 verified scores
+random_42 Kvasir 50/150
+random_42 Kvasir 100/150
+random_42 Kvasir 150/150
+random_42 COCO 50/100
+random_42 COCO 100/100
+random: wrote 800 verified scores
+hard_42 Kvasir 50/150
+hard_42 Kvasir 100/150
+hard_42 Kvasir 150/150
+hard_42 COCO 50/100
+hard_42 COCO 100/100
+hard: wrote 800 verified scores
+Validation screening passed: False
+2026-12-07T18:25:42+08:00 seed 42 did not pass; stop at screening
+2026-12-07T18:25:42+08:00 completed

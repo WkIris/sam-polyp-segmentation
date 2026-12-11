@@ -1,0 +1,59 @@
+{
+  "conditions": {
+    "exact": {
+      "n": 150,
+      "plain_dice_pct": 93.87528159042101,
+      "vote_dice_pct": 93.942568680404,
+      "change_pp": 0.06728708998299049,
+      "group_bootstrap_95ci_pp": [
+        0.016005930313266338,
+        0.11871231423396378
+      ]
+    },
+    "jitter": {
+      "n": 150,
+      "plain_dice_pct": 93.76092032163979,
+      "vote_dice_pct": 93.80490599277115,
+      "change_pp": 0.04398567113133941,
+      "group_bootstrap_95ci_pp": [
+        -0.027496712808862112,
+        0.11196158390832094
+      ]
+    },
+    "loose15": {
+      "n": 150,
+      "plain_dice_pct": 91.28379472334655,
+      "vote_dice_pct": 91.60029378694318,
+      "change_pp": 0.31649906359665425,
+      "group_bootstrap_95ci_pp": [
+        0.1969000684585745,
+        0.4514074014756161
+      ]
+    },
+    "loose30": {
+      "n": 150,
+      "plain_dice_pct": 87.73932913366636,
+      "vote_dice_pct": 88.11994108651882,
+      "change_pp": 0.38061195285246485,
+      "group_bootstrap_95ci_pp": [
+        0.24351943442751836,
+        0.5297743309947193
+      ]
+    }
+  },
+  "two_stress_mean_change_pp": 0.34855550822455955,
+  "kvasir_screen_passed": false,
+  "method": "single shared encoding, logits from original / -5% / +5% prompt with weights .50/.25/.25",
+  "split_sha256": "bc235a15ecd4ec056407d2d244b96e25f5ef50ade7c062755f8954798527d4f3",
+  "prompts_sha256": "fd9b9d84021fd6466dbf622e13a027973de185997bc5da9639bbaf8d2e49e9ac",
+  "data_files_verified": 300,
+  "split": "val",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "precision": "fp32",
+  "tf32": false,
+  "weights_sha256": "1a1fbebfcb585880e7106e7206d015f33656a74ae56edfed0eadbf77a321146c",
+  "epoch": 3,
+  "verified_existing_prompt_rows": 300,
+  "seconds_including_original_and_vote_scoring": 66.84812669997336,
+  "metrics_sha256": "1503951d65484229b440d222fd3306a8574111743fdfbd83fe413b4f3667012a"
+}

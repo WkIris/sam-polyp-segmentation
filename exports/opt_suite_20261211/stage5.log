@@ -1,0 +1,27 @@
+Reusing cached OOD dataset CVC-ClinicDB: 123 pairs
+Reusing cached OOD dataset CVC-ColonDB: 76 pairs
+Downloading ETIS-LaribPolypDB: 196 pairs from hf-mirror...
+Ready OOD dataset ETIS-LaribPolypDB: 196 pairs
+[OOD Router] CVC-ClinicDB       (n=123) | PatchGate Recall=90.24% | EmbGate Recall=100.00%
+[OOD Router] CVC-ColonDB        (n= 76) | PatchGate Recall=55.26% | EmbGate Recall=100.00%
+[OOD Router] ETIS-LaribPolypDB  (n=196) | PatchGate Recall=96.43% | EmbGate Recall=100.00%
+[OOD] E0           | CVC-ClinicDB       | jitter=80.84% (BIoU=54.05%) loose30=52.52% pt1=62.68%
+[OOD] E0           | CVC-ColonDB        | jitter=84.32% (BIoU=56.44%) loose30=59.35% pt1=60.64%
+[OOD] E0           | ETIS-LaribPolypDB  | jitter=90.30% (BIoU=68.89%) loose30=75.67% pt1=59.72%
+[OOD] E3           | CVC-ClinicDB       | jitter=88.11% (BIoU=63.95%) loose30=80.44% pt1=76.95%
+[OOD] E3           | CVC-ColonDB        | jitter=88.62% (BIoU=62.51%) loose30=79.75% pt1=62.70%
+[OOD] E3           | ETIS-LaribPolypDB  | jitter=91.20% (BIoU=72.83%) loose30=81.55% pt1=65.80%
+[OOD] E4_sealed    | CVC-ClinicDB       | jitter=89.28% (BIoU=66.33%) loose30=79.81% pt1=75.04%
+[OOD] E4_sealed    | CVC-ColonDB        | jitter=89.28% (BIoU=64.20%) loose30=81.82% pt1=69.47%
+[OOD] E4_sealed    | ETIS-LaribPolypDB  | jitter=90.06% (BIoU=73.24%) loose30=82.43% pt1=71.25%
+[OOD] E4_loose     | CVC-ClinicDB       | jitter=89.04% (BIoU=65.99%) loose30=82.36% pt1=76.92%
+[OOD] E4_loose     | CVC-ColonDB        | jitter=89.17% (BIoU=64.20%) loose30=82.65% pt1=69.68%
+[OOD] E4_loose     | ETIS-LaribPolypDB  | jitter=90.09% (BIoU=72.95%) loose30=83.87% pt1=71.92%
+[OOD] E4_distill   | CVC-ClinicDB       | jitter=88.81% (BIoU=65.90%) loose30=80.57% pt1=71.93%
+[OOD] E4_distill   | CVC-ColonDB        | jitter=89.00% (BIoU=64.12%) loose30=80.42% pt1=68.68%
+[OOD] E4_distill   | ETIS-LaribPolypDB  | jitter=90.48% (BIoU=73.13%) loose30=82.30% pt1=70.67%
+[OOD] ConvLoRA     | CVC-ClinicDB       | jitter=90.06% (BIoU=65.42%) loose30=76.84% pt1=77.56%
+[OOD] ConvLoRA     | CVC-ColonDB        | jitter=90.45% (BIoU=65.36%) loose30=82.22% pt1=65.94%
+[OOD] ConvLoRA     | ETIS-LaribPolypDB  | jitter=91.59% (BIoU=74.00%) loose30=80.94% pt1=67.51%
+Generated figures and summary_tables.md in /workspace/sam-polyp-a-20261125/outputs/opt_suite_20261211/stage5_ood_and_figures
+ALL STAGE 5 COMPLETE

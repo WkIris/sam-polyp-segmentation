@@ -1,0 +1,60 @@
+{
+  "split": "val",
+  "prompt_condition": "jitter",
+  "comparisons": {
+    "E1-E0": {
+      "change_pp": 10.524184715335274,
+      "group_bootstrap_95ci_pp": [
+        6.931570423078586,
+        14.500708452170272
+      ]
+    },
+    "E2-E1": {
+      "change_pp": -0.40707806906095484,
+      "group_bootstrap_95ci_pp": [
+        -1.0451621293626348,
+        0.18851267153275064
+      ]
+    },
+    "E3-E2": {
+      "change_pp": 4.011210283580643,
+      "group_bootstrap_95ci_pp": [
+        2.563189797673178,
+        5.664788814447083
+      ]
+    },
+    "E4-E3": {
+      "change_pp": 0.4095797312456445,
+      "group_bootstrap_95ci_pp": [
+        0.16123308432839564,
+        0.6695699302606238
+      ]
+    }
+  },
+  "figures": {
+    "成功案例.png": {
+      "image_id": "cju8abobpqbir08189u01huru",
+      "E0_dice": 0.00014581966273995145,
+      "E4_dice": 0.9886860270391701,
+      "E4_false_positive_pixels": 265,
+      "E4_false_negative_pixels": 566,
+      "figure_sha256": "6a30cd171705bac4992ecaadb48941eeaa0b5707a318fae0cf4c6af68afb03b8"
+    },
+    "失败案例_多分.png": {
+      "image_id": "cju87kbcen2av0987usezo8kn",
+      "E0_dice": 0.7769242206472716,
+      "E4_dice": 0.502250387608568,
+      "E4_false_positive_pixels": 30662,
+      "E4_false_negative_pixels": 2405,
+      "figure_sha256": "9b5b0aa89cc15619f7050921a94f1ce216bd40deaf08853ab6a4f753ab1fae29"
+    },
+    "失败案例_漏分.png": {
+      "image_id": "cju7b1ygu1msd0801hywhy0mc",
+      "E0_dice": 0.7246904336808155,
+      "E4_dice": 0.7023149808531068,
+      "E4_false_positive_pixels": 6888,
+      "E4_false_negative_pixels": 18843,
+      "figure_sha256": "df4efcb3bf79f1f10289d06ff0329496222125f177c011b074cfd92eb3be050b"
+    }
+  }
+}

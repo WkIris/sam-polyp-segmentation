@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "smoke_run": true,
+  "selected_epoch": 1,
+  "selected_initial_E3": false,
+  "best_checkpoint_sha256": "4d09c3f5a335eef30deaafaf1addcc4f42085cc28e13facaed9efb3427303862",
+  "initial_metrics": {
+    "Kvasir": {
+      "exact": {
+        "n": 2,
+        "dice": 0.9399736397677829,
+        "iou": 0.8874871776857738
+      },
+      "jitter": {
+        "n": 2,
+        "dice": 0.937889726568236,
+        "iou": 0.8840078901107828
+      }
+    },
+    "COCO": {
+      "exact": {
+        "n": 2,
+        "dice": 0.8824311964745988,
+        "iou": 0.7903429903429904
+      },
+      "jitter": {
+        "n": 2,
+        "dice": 0.8768408498906508,
+        "iou": 0.7816670921046925
+      }
+    }
+  },
+  "selected_metrics": {
+    "Kvasir": {
+      "exact": {
+        "n": 2,
+        "dice": 0.9398523896026473,
+        "iou": 0.8872676728736772
+      },
+      "jitter": {
+        "n": 2,
+        "dice": 0.937544254412778,
+        "iou": 0.8833934406601084
+      }
+    },
+    "COCO": {
+      "exact": {
+        "n": 2,
+        "dice": 0.8845798791958794,
+        "iou": 0.7937947789498917
+      },
+      "jitter": {
+        "n": 2,
+        "dice": 0.8789232676569891,
+        "iou": 0.7848308344133291
+      }
+    }
+  },
+  "selection": "max COCO val jitter Dice subject to Kvasir val jitter Dice >= initial minus tolerance; include initial E3",
+  "polyp_jitter_dice_delta_pp": -0.034547215545799315,
+  "coco_jitter_dice_delta_pp": 0.20824177663383292
+}

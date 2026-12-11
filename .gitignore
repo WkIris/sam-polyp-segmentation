@@ -1,0 +1,27 @@
+# Unrelated workspace directories & local caches
+.mosev2-*/
+.sam-work/
+.work/
+
+# Python / OS / IDE junk
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+# Heavy weights & dataset archives -> hosted cleanly in GitHub Release (v1.0-experiment-assets)
+*.pth
+*.pt
+*.zip
+*.tar.gz
+!exports/opt_suite_20261211/stage2_domain_moe/emb_gate.pt
+!exports/opt_suite_20261211/stage2_domain_moe/patch_gate.pt
+
+# Historical unpacked folders containing 10,000+ intermediate mask PNGs (summaries kept in exports/*.md)
+exports/E3_同框自我修正_20261130/
+exports/E3_组合与难图加权_20261129/
+exports/E3_顶会优化对照_20261129/
+exports/SAM_候选记录与B验证_20261130/
+exports/E3_双框与局部放大_20261130/

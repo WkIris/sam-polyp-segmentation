@@ -1,0 +1,76 @@
+{
+  "audit": "completed",
+  "seeds": {
+    "42": {
+      "rows_per_arm": {
+        "baseline": 800,
+        "random": 800,
+        "hard": 800
+      },
+      "arms": {
+        "baseline": {
+          "epochs": 3,
+          "exposures": {
+            "Kvasir": 2100,
+            "COCO": 900
+          },
+          "frozen_audits": 3,
+          "archived_baseline": true,
+          "foreground_audits": 0,
+          "training_minutes": 12.85239629385372
+        },
+        "random": {
+          "epochs": 3,
+          "exposures": {
+            "Kvasir": 2100,
+            "COCO": 900
+          },
+          "frozen_audits": 3,
+          "archived_baseline": false,
+          "foreground_audits": 3,
+          "training_minutes": 13.301667790922027
+        },
+        "hard": {
+          "epochs": 3,
+          "exposures": {
+            "Kvasir": 2100,
+            "COCO": 900
+          },
+          "frozen_audits": 3,
+          "archived_baseline": false,
+          "foreground_audits": 3,
+          "training_minutes": 13.34226614696284
+        }
+      },
+      "schedule": {
+        "1": {
+          "ordered_images_and_boxes_sha256": "001500ed5c8b306317bf6a90692dfe8445c477aa7b46d79bc0ff28ba962d509e",
+          "eligible_kvasir_pixels": 38464417,
+          "selected_kvasir_pixels": 7693168
+        },
+        "2": {
+          "ordered_images_and_boxes_sha256": "03efb21af470948040dd48c9973426bd49ba91932b07379c5361a2e4ba954e01",
+          "eligible_kvasir_pixels": 38464417,
+          "selected_kvasir_pixels": 7693168
+        },
+        "3": {
+          "ordered_images_and_boxes_sha256": "5fd8fcda5913b7f0c0e088f0a09a5c11744bd067fd492c816d543fb0cc5b9c7b",
+          "eligible_kvasir_pixels": 38464417,
+          "selected_kvasir_pixels": 7693168
+        }
+      },
+      "archived_comparison": {
+        "changed_count_pairs": 0,
+        "compared": 800,
+        "max_image_dice_drift_pp": 0.0,
+        "exact_reproduction": true
+      },
+      "screening_passed": false,
+      "failed_gates": [
+        "loose30_dice_drop_at_most_0.20pp",
+        "loose30_precision_drop_at_most_0.50pp",
+        "coco_jitter_iou_drop_at_most_0.50pp"
+      ]
+    }
+  }
+}

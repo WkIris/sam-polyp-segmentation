@@ -1,0 +1,26 @@
+{
+  "protocol": "sam_box_eval_v1",
+  "split": "val",
+  "evaluated_images": 150,
+  "available_images": 150,
+  "smoke_run": false,
+  "checkpoint": "checkpoints/sam_vit_b_01ec64.pth",
+  "checkpoint_sha256": "ec2df62732614e57411cdcf32a23ffdf28910380d03139ee0f4fcbe91eb8c912",
+  "script_sha256": "6d0493d108a8e04884e8998c79c605d2d045fa54a506acb88644233275183347",
+  "prompts_sha256": "fd9b9d84021fd6466dbf622e13a027973de185997bc5da9639bbaf8d2e49e9ac",
+  "split_sha256": "bc235a15ecd4ec056407d2d244b96e25f5ef50ade7c062755f8954798527d4f3",
+  "conditions": [
+    "exact",
+    "jitter"
+  ],
+  "model": "vit_b",
+  "precision": "float32",
+  "multimask_output": false,
+  "logit_threshold": 0.0,
+  "metric_reduction": "mean of per-image foreground Dice and IoU at original resolution",
+  "device": "cuda",
+  "torch": "2.7.0a0+79aa17489c.nv25.04",
+  "cuda": "12.9",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "sam_install": "{\"archive_info\": {\"hash\": \"sha256=bd745166937cc6aeaec33c8fcccf6d84c44969c2b4e584b2c45b29bfee14a0b1\", \"hashes\": {\"sha256\": \"bd745166937cc6aeaec33c8fcccf6d84c44969c2b4e584b2c45b29bfee14a0b1\"}}}"
+}

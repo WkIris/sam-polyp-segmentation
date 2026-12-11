@@ -1,0 +1,133 @@
+{
+  "status": "complete",
+  "images": 150,
+  "split": "Kvasir validation",
+  "source_sha256": {
+    "base": "ec2df62732614e57411cdcf32a23ffdf28910380d03139ee0f4fcbe91eb8c912",
+    "control": "768eca546b22c6414d68359aeb02d3b902767b29c41116d8f07c56dcd8610401",
+    "loose": "c5dc500a9d8cc201e2e3d8917801760ffcad333e8a810138dbcbc18527848a8b",
+    "groups": "ab01cbf65f33830d72e2f8bc54b9b9d68dfa73d717087d4a4e7dae9f83521899",
+    "prompts": "fd9b9d84021fd6466dbf622e13a027973de185997bc5da9639bbaf8d2e49e9ac"
+  },
+  "script_sha256": "79dbd32b99a84eb705b36eb954b8562d950d07eefec5536c16d20ad466108cf5",
+  "fold_rule": "sha256(threshold-e4-v1:group), alternating group ranks",
+  "protocol": "condition-specific control threshold chosen for closest macro recall to loose at logit zero using only the opposite fold; macro mean over held-out images",
+  "thresholds": "strictly greater than logit; fixed grid -12 to 12 in 0.05 increments",
+  "fp_per_gt": "false positive pixels divided by true polyp pixels per image",
+  "dtype": "float32",
+  "tf32": false,
+  "torch": "2.7.0a0+7c8ec84dab.nv25.03",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "results": {
+    "jitter": {
+      "folds": [
+        {
+          "heldout_fold": 0,
+          "calibration_images": 74,
+          "heldout_images": 76,
+          "selected_logit": 0.75,
+          "probability": 0.679178699175393,
+          "calibration_target_recall": 0.9260186908833745,
+          "calibration_control_recall": 0.926071906031141,
+          "edge_of_grid": false,
+          "heldout_groups": 73,
+          "heldout_control_tuned_minus_loose_recall_pp": -0.4626411800554718
+        },
+        {
+          "heldout_fold": 1,
+          "calibration_images": 76,
+          "heldout_images": 74,
+          "selected_logit": 0.550000011920929,
+          "probability": 0.6341355937765473,
+          "calibration_target_recall": 0.9332328040466557,
+          "calibration_control_recall": 0.9331920930422674,
+          "edge_of_grid": false,
+          "heldout_groups": 73,
+          "heldout_control_tuned_minus_loose_recall_pp": 0.42127837043563815
+        }
+      ],
+      "macro_metrics": {
+        "control_default": {
+          "recall": 0.9430689859249277,
+          "precision": 0.9381021196829951,
+          "dice": 0.9363669493357122,
+          "fp_per_gt": 0.07872133336772294
+        },
+        "control_tuned": {
+          "recall": 0.9294080995346389,
+          "precision": 0.9485789541827783,
+          "dice": 0.9344844292227414,
+          "fp_per_gt": 0.0644129081175206
+        },
+        "loose_default": {
+          "recall": 0.9296738415527709,
+          "precision": 0.9490801479091103,
+          "dice": 0.9349811741420481,
+          "fp_per_gt": 0.06336136292864132
+        }
+      },
+      "loose_minus_control_tuned_pp": {
+        "recall": 0.026574201813190847,
+        "precision": 0.05011937263321968,
+        "dice": 0.049674491930684184,
+        "fp_per_gt": -0.10515451888792399
+      }
+    },
+    "loose30": {
+      "folds": [
+        {
+          "heldout_fold": 0,
+          "calibration_images": 74,
+          "heldout_images": 76,
+          "selected_logit": 0.699999988079071,
+          "probability": 0.6681877695251427,
+          "calibration_target_recall": 0.9544175070983593,
+          "calibration_control_recall": 0.9542964870790179,
+          "edge_of_grid": false,
+          "heldout_groups": 73,
+          "heldout_control_tuned_minus_loose_recall_pp": -0.3259779742504272
+        },
+        {
+          "heldout_fold": 1,
+          "calibration_images": 76,
+          "heldout_images": 74,
+          "selected_logit": 0.550000011920929,
+          "probability": 0.6341355937765473,
+          "calibration_target_recall": 0.9558287899048762,
+          "calibration_control_recall": 0.9559956064106354,
+          "edge_of_grid": false,
+          "heldout_groups": 73,
+          "heldout_control_tuned_minus_loose_recall_pp": 0.25283868761871
+        }
+      ],
+      "macro_metrics": {
+        "control_default": {
+          "recall": 0.9667358004865025,
+          "precision": 0.8230687676176718,
+          "dice": 0.8743149311622264,
+          "fp_per_gt": 0.34146832732579996
+        },
+        "control_tuned": {
+          "recall": 0.9547282728430442,
+          "precision": 0.846758343877293,
+          "dice": 0.8836082748814665,
+          "fp_per_gt": 0.2778448162952778
+        },
+        "loose_default": {
+          "recall": 0.9551325570536612,
+          "precision": 0.8588311388935665,
+          "dice": 0.8920284791859007,
+          "fp_per_gt": 0.26040737547170223
+        }
+      },
+      "loose_minus_control_tuned_pp": {
+        "recall": 0.04042842106165286,
+        "precision": 1.207279501627375,
+        "dice": 0.842020430443382,
+        "fp_per_gt": -1.7437440823575519
+      }
+    }
+  },
+  "counts_sha256": "c4935d65f856db6965c2bc84e18a03eba61d423f77aa63b8c3cef25432e100da",
+  "paired_sha256": "520ec69822e4709c17955e9d4553a2e9d97ebf4eea73fd0b5d7b54a31b115c56"
+}

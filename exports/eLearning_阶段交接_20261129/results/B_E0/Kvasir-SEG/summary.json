@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "evaluated_images": 150,
+  "smoke_run": false,
+  "elapsed_seconds": 10.026839886966627,
+  "peak_allocated_gpu_gib": 2.7064461708068848,
+  "metrics": {
+    "exact": {
+      "n": 150,
+      "dice": 0.8061787740023052,
+      "iou": 0.7459931170394191
+    },
+    "jitter": {
+      "n": 150,
+      "dice": 0.7918406309893866,
+      "iou": 0.7235586254192294
+    }
+  }
+}

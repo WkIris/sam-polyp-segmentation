@@ -1,0 +1,587 @@
+{
+  "E0": {
+    "COCO/exact": {
+      "n": 100,
+      "dice_pct": 84.70387556640148,
+      "iou_pct": 76.50351966922099
+    },
+    "COCO_small/exact": {
+      "n": 42,
+      "dice_pct": 85.26130855472157,
+      "iou_pct": 76.1205717574321
+    },
+    "COCO/jitter": {
+      "n": 100,
+      "dice_pct": 83.45037877265395,
+      "iou_pct": 74.73852787434666
+    },
+    "COCO_small/jitter": {
+      "n": 42,
+      "dice_pct": 85.1881251799601,
+      "iou_pct": 76.14827903385137
+    },
+    "COCO/point1": {
+      "n": 100,
+      "dice_pct": 63.89677238864206,
+      "iou_pct": 54.187292472538104
+    },
+    "COCO_small/point1": {
+      "n": 42,
+      "dice_pct": 68.920514430452,
+      "iou_pct": 58.730426873920514
+    },
+    "Kvasir/exact": {
+      "n": 150,
+      "dice_pct": 80.62262086374325,
+      "iou_pct": 74.60094946912507,
+      "boundary_iou_pct": 47.125100195710054
+    },
+    "Kvasir/jitter": {
+      "n": 150,
+      "dice_pct": 79.22297391269643,
+      "iou_pct": 72.38570694842355,
+      "boundary_iou_pct": 43.74543716253221
+    },
+    "Kvasir/loose15": {
+      "n": 150,
+      "dice_pct": 66.89329805289391,
+      "iou_pct": 60.2193791426599,
+      "boundary_iou_pct": 39.21322513680184
+    },
+    "Kvasir/loose30": {
+      "n": 150,
+      "dice_pct": 47.14530951677218,
+      "iou_pct": 40.116125783947396,
+      "boundary_iou_pct": 25.80188885365485
+    },
+    "Kvasir/point1": {
+      "n": 150,
+      "dice_pct": 68.64858987066566,
+      "iou_pct": 60.27540612614182,
+      "boundary_iou_pct": 36.75755730785827
+    },
+    "elapsed_sec": 41.72,
+    "alpha": 0.0,
+    "checkpoint": "/workspace/sam-polyp-a-20261125/checkpoints/sam_vit_b_01ec64.pth"
+  },
+  "WiSE_E3_a0.2": {
+    "COCO/exact": {
+      "n": 100,
+      "dice_pct": 85.65136185061655,
+      "iou_pct": 77.0363472034915
+    },
+    "COCO_small/exact": {
+      "n": 42,
+      "dice_pct": 83.72171339370063,
+      "iou_pct": 73.94603960861946
+    },
+    "COCO/jitter": {
+      "n": 100,
+      "dice_pct": 84.56667193526003,
+      "iou_pct": 75.7350384188412
+    },
+    "COCO_small/jitter": {
+      "n": 42,
+      "dice_pct": 83.45314607068313,
+      "iou_pct": 73.70407393617526
+    },
+    "COCO/point1": {
+      "n": 100,
+      "dice_pct": 64.39086686574463,
+      "iou_pct": 53.80248377765947
+    },
+    "COCO_small/point1": {
+      "n": 42,
+      "dice_pct": 65.21394552841534,
+      "iou_pct": 54.12005641847529
+    },
+    "Kvasir/exact": {
+      "n": 150,
+      "dice_pct": 88.89526510181395,
+      "iou_pct": 82.39680132909302,
+      "boundary_iou_pct": 58.190593812697614
+    },
+    "Kvasir/jitter": {
+      "n": 150,
+      "dice_pct": 88.7355468026523,
+      "iou_pct": 81.96804504886629,
+      "boundary_iou_pct": 56.556826965411844
+    },
+    "Kvasir/loose15": {
+      "n": 150,
+      "dice_pct": 83.83914418167112,
+      "iou_pct": 75.41600528386529,
+      "boundary_iou_pct": 50.82294430930461
+    },
+    "Kvasir/loose30": {
+      "n": 150,
+      "dice_pct": 75.55862090109983,
+      "iou_pct": 64.83725035120518,
+      "boundary_iou_pct": 40.449848418384235
+    },
+    "Kvasir/point1": {
+      "n": 150,
+      "dice_pct": 74.5067483681963,
+      "iou_pct": 66.12520211848278,
+      "boundary_iou_pct": 42.96969181031455
+    },
+    "elapsed_sec": 42.88,
+    "alpha": 0.2,
+    "checkpoint": "/workspace/sam-polyp-a-20261125/outputs/e4_final_round_20261202/project/handoffs/20261129_A/outputs/E3/best.pt"
+  },
+  "WiSE_E3_a0.4": {
+    "COCO/exact": {
+      "n": 100,
+      "dice_pct": 82.225279285415,
+      "iou_pct": 72.867596938622
+    },
+    "COCO_small/exact": {
+      "n": 42,
+      "dice_pct": 79.3387939071363,
+      "iou_pct": 68.43594139618921
+    },
+    "COCO/jitter": {
+      "n": 100,
+      "dice_pct": 82.20522514366228,
+      "iou_pct": 72.72107642084372
+    },
+    "COCO_small/jitter": {
+      "n": 42,
+      "dice_pct": 79.22054866381187,
+      "iou_pct": 68.39171155403093
+    },
+    "COCO/point1": {
+      "n": 100,
+      "dice_pct": 55.06291742452907,
+      "iou_pct": 43.850237815753
+    },
+    "COCO_small/point1": {
+      "n": 42,
+      "dice_pct": 45.442865816951496,
+      "iou_pct": 35.64946237738931
+    },
+    "Kvasir/exact": {
+      "n": 150,
+      "dice_pct": 91.86112431827766,
+      "iou_pct": 86.2445630099599,
+      "boundary_iou_pct": 63.44974049165497
+    },
+    "Kvasir/jitter": {
+      "n": 150,
+      "dice_pct": 91.98755327710354,
+      "iou_pct": 86.30033784150581,
+      "boundary_iou_pct": 62.274194707202945
+    },
+    "Kvasir/loose15": {
+      "n": 150,
+      "dice_pct": 88.27487595859738,
+      "iou_pct": 81.18465090405765,
+      "boundary_iou_pct": 56.93032556332373
+    },
+    "Kvasir/loose30": {
+      "n": 150,
+      "dice_pct": 83.64148100101647,
+      "iou_pct": 74.83200195329947,
+      "boundary_iou_pct": 50.09240540282032
+    },
+    "Kvasir/point1": {
+      "n": 150,
+      "dice_pct": 83.92478329508845,
+      "iou_pct": 75.45562317710184,
+      "boundary_iou_pct": 50.55868747439596
+    },
+    "elapsed_sec": 42.46,
+    "alpha": 0.4,
+    "checkpoint": "/workspace/sam-polyp-a-20261125/outputs/e4_final_round_20261202/project/handoffs/20261129_A/outputs/E3/best.pt"
+  },
+  "WiSE_E3_a0.6": {
+    "COCO/exact": {
+      "n": 100,
+      "dice_pct": 78.56446262365483,
+      "iou_pct": 68.61705768362016
+    },
+    "COCO_small/exact": {
+      "n": 42,
+      "dice_pct": 73.82112464003401,
+      "iou_pct": 61.5334303989698
+    },
+    "COCO/jitter": {
+      "n": 100,
+      "dice_pct": 77.76894079352027,
+      "iou_pct": 67.71112879741705
+    },
+    "COCO_small/jitter": {
+      "n": 42,
+      "dice_pct": 73.29735108234254,
+      "iou_pct": 61.1045546266801
+    },
+    "COCO/point1": {
+      "n": 100,
+      "dice_pct": 43.588900287085536,
+      "iou_pct": 33.81163410020675
+    },
+    "COCO_small/point1": {
+      "n": 42,
+      "dice_pct": 27.866460497020572,
+      "iou_pct": 20.69119172487948
+    },
+    "Kvasir/exact": {
+      "n": 150,
+      "dice_pct": 93.05990184201303,
+      "iou_pct": 88.02186723251721,
+      "boundary_iou_pct": 65.82026369208708
+    },
+    "Kvasir/jitter": {
+      "n": 150,
+      "dice_pct": 92.75129849283738,
+      "iou_pct": 87.47686960384236,
+      "boundary_iou_pct": 64.40395019666725
+    },
+    "Kvasir/loose15": {
+      "n": 150,
+      "dice_pct": 90.47606497214421,
+      "iou_pct": 84.10345611882974,
+      "boundary_iou_pct": 60.07497964590881
+    },
+    "Kvasir/loose30": {
+      "n": 150,
+      "dice_pct": 86.4371972545259,
+      "iou_pct": 78.35056942951152,
+      "boundary_iou_pct": 53.522374073490795
+    },
+    "Kvasir/point1": {
+      "n": 150,
+      "dice_pct": 85.2455310798186,
+      "iou_pct": 76.92203223995242,
+      "boundary_iou_pct": 52.0714311058179
+    },
+    "elapsed_sec": 42.47,
+    "alpha": 0.6,
+    "checkpoint": "/workspace/sam-polyp-a-20261125/outputs/e4_final_round_20261202/project/handoffs/20261129_A/outputs/E3/best.pt"
+  },
+  "WiSE_E3_a0.8": {
+    "COCO/exact": {
+      "n": 100,
+      "dice_pct": 75.88126822919288,
+      "iou_pct": 65.424221554562
+    },
+    "COCO_small/exact": {
+      "n": 42,
+      "dice_pct": 68.7470244244579,
+      "iou_pct": 56.02592787579661
+    },
+    "COCO/jitter": {
+      "n": 100,
+      "dice_pct": 75.0830569277521,
+      "iou_pct": 64.45326657758838
+    },
+    "COCO_small/jitter": {
+      "n": 42,
+      "dice_pct": 68.30801883296202,
+      "iou_pct": 55.66042695533832
+    },
+    "COCO/point1": {
+      "n": 100,
+      "dice_pct": 40.14815468845693,
+      "iou_pct": 31.342741928837132
+    },
+    "COCO_small/point1": {
+      "n": 42,
+      "dice_pct": 23.858553881014068,
+      "iou_pct": 17.704888724206533
+    },
+    "Kvasir/exact": {
+      "n": 150,
+      "dice_pct": 93.39466783540084,
+      "iou_pct": 88.4272094464215,
+      "boundary_iou_pct": 66.53363489731152
+    },
+    "Kvasir/jitter": {
+      "n": 150,
+      "dice_pct": 93.27262756297615,
+      "iou_pct": 88.12570861944002,
+      "boundary_iou_pct": 65.76659325775833
+    },
+    "Kvasir/loose15": {
+      "n": 150,
+      "dice_pct": 90.84428050557875,
+      "iou_pct": 84.51742777120167,
+      "boundary_iou_pct": 60.42410282279398
+    },
+    "Kvasir/loose30": {
+      "n": 150,
+      "dice_pct": 87.41295992830183,
+      "iou_pct": 79.52565242160922,
+      "boundary_iou_pct": 54.52944744063471
+    },
+    "Kvasir/point1": {
+      "n": 150,
+      "dice_pct": 86.33958127242349,
+      "iou_pct": 78.35559963260675,
+      "boundary_iou_pct": 53.48767477401525
+    },
+    "elapsed_sec": 42.48,
+    "alpha": 0.8,
+    "checkpoint": "/workspace/sam-polyp-a-20261125/outputs/e4_final_round_20261202/project/handoffs/20261129_A/outputs/E3/best.pt"
+  },
+  "E3": {
+    "COCO/exact": {
+      "n": 100,
+      "dice_pct": 72.12002742687022,
+      "iou_pct": 60.898113910983156
+    },
+    "COCO_small/exact": {
+      "n": 42,
+      "dice_pct": 63.33283867047174,
+      "iou_pct": 49.933609802880916
+    },
+    "COCO/jitter": {
+      "n": 100,
+      "dice_pct": 71.43348772162872,
+      "iou_pct": 59.92624951015767
+    },
+    "COCO_small/jitter": {
+      "n": 42,
+      "dice_pct": 62.49643003820972,
+      "iou_pct": 49.06664480181255
+    },
+    "COCO/point1": {
+      "n": 100,
+      "dice_pct": 35.69904454664887,
+      "iou_pct": 27.20580078756213
+    },
+    "COCO_small/point1": {
+      "n": 42,
+      "dice_pct": 17.14892290504703,
+      "iou_pct": 12.06087017203778
+    },
+    "Kvasir/exact": {
+      "n": 150,
+      "dice_pct": 93.52655817943632,
+      "iou_pct": 88.53300521779751,
+      "boundary_iou_pct": 66.53944561575292
+    },
+    "Kvasir/jitter": {
+      "n": 150,
+      "dice_pct": 93.35134578963653,
+      "iou_pct": 88.2067927122788,
+      "boundary_iou_pct": 65.80953511753094
+    },
+    "Kvasir/loose15": {
+      "n": 150,
+      "dice_pct": 90.72094667380068,
+      "iou_pct": 84.35453597962989,
+      "boundary_iou_pct": 60.14154666026609
+    },
+    "Kvasir/loose30": {
+      "n": 150,
+      "dice_pct": 87.81930199064637,
+      "iou_pct": 80.17567125641575,
+      "boundary_iou_pct": 55.15960086162014
+    },
+    "Kvasir/point1": {
+      "n": 150,
+      "dice_pct": 84.34321525508368,
+      "iou_pct": 75.73632147891524,
+      "boundary_iou_pct": 48.75627191548495
+    },
+    "elapsed_sec": 42.52,
+    "alpha": 1.0,
+    "checkpoint": "/workspace/sam-polyp-a-20261125/outputs/e4_final_round_20261202/project/handoffs/20261129_A/outputs/E3/best.pt"
+  },
+  "E4_sealed": {
+    "COCO/exact": {
+      "n": 100,
+      "dice_pct": 83.03955745529372,
+      "iou_pct": 73.89271006369962
+    },
+    "COCO_small/exact": {
+      "n": 42,
+      "dice_pct": 81.31473307150314,
+      "iou_pct": 70.91969025442103
+    },
+    "COCO/jitter": {
+      "n": 100,
+      "dice_pct": 82.17784608680793,
+      "iou_pct": 72.57067909682068
+    },
+    "COCO_small/jitter": {
+      "n": 42,
+      "dice_pct": 80.45183910483532,
+      "iou_pct": 69.49848856302656
+    },
+    "COCO/point1": {
+      "n": 100,
+      "dice_pct": 55.45122201167819,
+      "iou_pct": 44.25446806741065
+    },
+    "COCO_small/point1": {
+      "n": 42,
+      "dice_pct": 51.10683008975491,
+      "iou_pct": 40.21026064780535
+    },
+    "Kvasir/exact": {
+      "n": 150,
+      "dice_pct": 93.8752696011661,
+      "iou_pct": 89.07727851723165,
+      "boundary_iou_pct": 67.62309101151101
+    },
+    "Kvasir/jitter": {
+      "n": 150,
+      "dice_pct": 93.76090674678717,
+      "iou_pct": 88.86064777859362,
+      "boundary_iou_pct": 66.8300459320999
+    },
+    "Kvasir/loose15": {
+      "n": 150,
+      "dice_pct": 91.28378244637324,
+      "iou_pct": 85.15343055409542,
+      "boundary_iou_pct": 61.214853670058304
+    },
+    "Kvasir/loose30": {
+      "n": 150,
+      "dice_pct": 87.7393258091782,
+      "iou_pct": 80.03348376560132,
+      "boundary_iou_pct": 54.997187505563936
+    },
+    "Kvasir/point1": {
+      "n": 150,
+      "dice_pct": 67.12738825357692,
+      "iou_pct": 55.04259492495843,
+      "boundary_iou_pct": 30.92088770312924
+    },
+    "elapsed_sec": 42.54,
+    "alpha": 1.0,
+    "checkpoint": "/workspace/sam-polyp-a-20261125/outputs/e4_final_round_20261202/project/reference/E4_replay_epoch3.pt"
+  },
+  "E4_loose": {
+    "COCO/exact": {
+      "n": 100,
+      "dice_pct": 82.98881611719203,
+      "iou_pct": 74.00216917883259
+    },
+    "COCO_small/exact": {
+      "n": 42,
+      "dice_pct": 80.96479299215233,
+      "iou_pct": 70.90408728858
+    },
+    "COCO/jitter": {
+      "n": 100,
+      "dice_pct": 82.20003168904726,
+      "iou_pct": 72.9420643975245
+    },
+    "COCO_small/jitter": {
+      "n": 42,
+      "dice_pct": 79.85341632828622,
+      "iou_pct": 69.42311110532043
+    },
+    "COCO/point1": {
+      "n": 100,
+      "dice_pct": 54.82556672931958,
+      "iou_pct": 43.929679900302226
+    },
+    "COCO_small/point1": {
+      "n": 42,
+      "dice_pct": 48.24107512932033,
+      "iou_pct": 37.86506470897205
+    },
+    "Kvasir/exact": {
+      "n": 150,
+      "dice_pct": 93.73252940137534,
+      "iou_pct": 88.86383843679862,
+      "boundary_iou_pct": 67.6820145927272
+    },
+    "Kvasir/jitter": {
+      "n": 150,
+      "dice_pct": 93.49811741420477,
+      "iou_pct": 88.463315462101,
+      "boundary_iou_pct": 66.62770300641154
+    },
+    "Kvasir/loose15": {
+      "n": 150,
+      "dice_pct": 92.03552804465531,
+      "iou_pct": 86.25941840078637,
+      "boundary_iou_pct": 63.19024852730447
+    },
+    "Kvasir/loose30": {
+      "n": 150,
+      "dice_pct": 89.20284791859007,
+      "iou_pct": 82.11582898403901,
+      "boundary_iou_pct": 57.870621718984616
+    },
+    "Kvasir/point1": {
+      "n": 150,
+      "dice_pct": 70.21324722791285,
+      "iou_pct": 58.46526443812724,
+      "boundary_iou_pct": 33.11419466629055
+    },
+    "elapsed_sec": 42.64,
+    "alpha": 1.0,
+    "checkpoint": "/workspace/sam-polyp-a-20261125/outputs/e4_final_round_20261202/project/runs/matched_loose/epoch_3.pt"
+  },
+  "Pure_loose": {
+    "COCO/exact": {
+      "n": 100,
+      "dice_pct": 77.525900806712,
+      "iou_pct": 67.4740423561671
+    },
+    "COCO_small/exact": {
+      "n": 42,
+      "dice_pct": 71.64414253704683,
+      "iou_pct": 59.3297628894886
+    },
+    "COCO/jitter": {
+      "n": 100,
+      "dice_pct": 77.32986616062333,
+      "iou_pct": 67.14229920244065
+    },
+    "COCO_small/jitter": {
+      "n": 42,
+      "dice_pct": 71.85475326134787,
+      "iou_pct": 59.58824377178429
+    },
+    "COCO/point1": {
+      "n": 100,
+      "dice_pct": 56.37389402994998,
+      "iou_pct": 44.97900506313223
+    },
+    "COCO_small/point1": {
+      "n": 42,
+      "dice_pct": 42.47681722162679,
+      "iou_pct": 31.241461071857334
+    },
+    "Kvasir/exact": {
+      "n": 150,
+      "dice_pct": 94.10310201282061,
+      "iou_pct": 89.5364546620254,
+      "boundary_iou_pct": 68.56898342007892
+    },
+    "Kvasir/jitter": {
+      "n": 150,
+      "dice_pct": 93.69270159335495,
+      "iou_pct": 88.88630235696077,
+      "boundary_iou_pct": 67.19711506693807
+    },
+    "Kvasir/loose15": {
+      "n": 150,
+      "dice_pct": 91.74034982930547,
+      "iou_pct": 85.82269238134637,
+      "boundary_iou_pct": 62.969254991638635
+    },
+    "Kvasir/loose30": {
+      "n": 150,
+      "dice_pct": 88.76531253094574,
+      "iou_pct": 81.33031906264472,
+      "boundary_iou_pct": 56.65139125638704
+    },
+    "Kvasir/point1": {
+      "n": 150,
+      "dice_pct": 73.9226229552484,
+      "iou_pct": 65.21945244729672,
+      "boundary_iou_pct": 40.586183231334886
+    },
+    "elapsed_sec": 42.54,
+    "alpha": 1.0,
+    "checkpoint": "/workspace/sam-polyp-a-20261125/outputs/E3_candidate_followup_20261130/training/loose/42/best.pt"
+  }
+}

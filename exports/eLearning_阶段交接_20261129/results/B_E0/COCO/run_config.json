@@ -1,0 +1,21 @@
+{
+  "protocol": "coco_mini_v1",
+  "split": "val",
+  "n": 100,
+  "smoke_run": false,
+  "model": "vit_b",
+  "manifest_sha256": "26437540d82dcb5c071785fc4f4f80a1c5d84c83a835004636b4724fdb7a3e2e",
+  "checkpoint_sha256": "ec2df62732614e57411cdcf32a23ffdf28910380d03139ee0f4fcbe91eb8c912",
+  "script_sha256": "68cd23bf44453c114486e472cd9822aa1e89f80ea273dcd871e6c6e1b53ebcfd",
+  "shared_script_sha256": "6d0493d108a8e04884e8998c79c605d2d045fa54a506acb88644233275183347",
+  "torch": "2.7.0a0+79aa17489c.nv25.04",
+  "cuda": "12.9",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "precision": "float32",
+  "single_mask": true,
+  "prediction_threshold": "logit>0",
+  "GT_threshold": 128,
+  "task": "GT-box-prompted single COCO instance, custom category-balanced subset; not COCO AP",
+  "reduction": "unweighted mean of per-instance IoU and Dice at original resolution",
+  "sam_install": "{\"archive_info\": {\"hash\": \"sha256=bd745166937cc6aeaec33c8fcccf6d84c44969c2b4e584b2c45b29bfee14a0b1\", \"hashes\": {\"sha256\": \"bd745166937cc6aeaec33c8fcccf6d84c44969c2b4e584b2c45b29bfee14a0b1\"}}}"
+}

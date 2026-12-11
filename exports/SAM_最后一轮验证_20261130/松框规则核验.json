@@ -1,0 +1,11 @@
+{
+  "train_images": 700,
+  "validation_images": 150,
+  "train_split_sha256": "be1b2e75e329a58ed9084b446f5a1ee8dd78ae63ab7eccc8515d2c85d283e8e3",
+  "selected_kvasir_per_epoch": {
+    "1": 166,
+    "2": 177,
+    "3": 162
+  },
+  "pressure_conditions_verified": 300
+}

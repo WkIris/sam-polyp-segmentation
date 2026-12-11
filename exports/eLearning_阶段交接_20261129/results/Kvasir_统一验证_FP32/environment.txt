@@ -1,0 +1,10 @@
+Linux 5.15.0-119-generic
+NVIDIA GeForce RTX 3090, 550.54.14, 24576 MiB
+Python 3.12.3
+PyTorch 2.7.0a0+7c8ec84dab.nv25.03
+TorchVision 0.22.0a0
+NumPy 1.26.4
+Pillow 11.1.0
+CUDA 12.8
+cuDNN 90800
+NVIDIA_TF32_OVERRIDE 0

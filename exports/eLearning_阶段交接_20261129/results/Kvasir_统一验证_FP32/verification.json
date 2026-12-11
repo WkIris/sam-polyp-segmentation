@@ -1,0 +1,15 @@
+{
+  "models": [
+    "E0",
+    "E1",
+    "E2",
+    "E3"
+  ],
+  "images": 150,
+  "rows_per_model": 300,
+  "conditions": {
+    "exact": 150,
+    "jitter": 150
+  },
+  "identical_manifest_order_and_coordinates": true
+}

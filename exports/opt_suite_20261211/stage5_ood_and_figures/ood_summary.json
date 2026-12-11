@@ -1,0 +1,399 @@
+{
+  "router_ood": {
+    "CVC-ClinicDB": {
+      "n": 123,
+      "patch_gate_polyp_recall_pct": 90.2439024390244,
+      "patch_gate_mean_prob": 0.6876908033722784,
+      "emb_gate_polyp_recall_pct": 100.0,
+      "emb_gate_mean_prob": 0.9147163542305551
+    },
+    "CVC-ColonDB": {
+      "n": 76,
+      "patch_gate_polyp_recall_pct": 55.26315789473685,
+      "patch_gate_mean_prob": 0.5074770864785502,
+      "emb_gate_polyp_recall_pct": 100.0,
+      "emb_gate_mean_prob": 0.9814988398238232
+    },
+    "ETIS-LaribPolypDB": {
+      "n": 196,
+      "patch_gate_polyp_recall_pct": 96.42857142857143,
+      "patch_gate_mean_prob": 0.7068220784469527,
+      "emb_gate_polyp_recall_pct": 100.0,
+      "emb_gate_mean_prob": 0.927251761056939
+    }
+  },
+  "models": {
+    "E0": {
+      "CVC-ClinicDB": {
+        "jitter": {
+          "n": 123,
+          "dice_pct": 80.8370836942111,
+          "iou_pct": 73.73103824147981,
+          "boundary_iou_pct": 54.05405203481878
+        },
+        "loose30": {
+          "n": 123,
+          "dice_pct": 52.51668184593174,
+          "iou_pct": 45.2930961105716,
+          "boundary_iou_pct": 33.219425389239944
+        },
+        "point1": {
+          "n": 123,
+          "dice_pct": 62.684928340325996,
+          "iou_pct": 54.390542564780056,
+          "boundary_iou_pct": 39.01986647961881
+        }
+      },
+      "CVC-ColonDB": {
+        "jitter": {
+          "n": 76,
+          "dice_pct": 84.32175561630521,
+          "iou_pct": 75.70313488291956,
+          "boundary_iou_pct": 56.44262236917831
+        },
+        "loose30": {
+          "n": 76,
+          "dice_pct": 59.349100424161584,
+          "iou_pct": 49.58744173005451,
+          "boundary_iou_pct": 36.10645841564492
+        },
+        "point1": {
+          "n": 76,
+          "dice_pct": 60.63828145166512,
+          "iou_pct": 51.33816878500518,
+          "boundary_iou_pct": 35.11343196000098
+        }
+      },
+      "ETIS-LaribPolypDB": {
+        "jitter": {
+          "n": 196,
+          "dice_pct": 90.29890363316238,
+          "iou_pct": 83.17970395652043,
+          "boundary_iou_pct": 68.88783141644068
+        },
+        "loose30": {
+          "n": 196,
+          "dice_pct": 75.67312150525403,
+          "iou_pct": 65.48165767651268,
+          "boundary_iou_pct": 53.599264840533365
+        },
+        "point1": {
+          "n": 196,
+          "dice_pct": 59.7245681712131,
+          "iou_pct": 51.82806549172526,
+          "boundary_iou_pct": 43.01273547412484
+        }
+      }
+    },
+    "E3": {
+      "CVC-ClinicDB": {
+        "jitter": {
+          "n": 123,
+          "dice_pct": 88.11211012302566,
+          "iou_pct": 81.25443493963157,
+          "boundary_iou_pct": 63.946675220540925
+        },
+        "loose30": {
+          "n": 123,
+          "dice_pct": 80.4362356956292,
+          "iou_pct": 70.37394238184962,
+          "boundary_iou_pct": 49.36029102078901
+        },
+        "point1": {
+          "n": 123,
+          "dice_pct": 76.95337604483323,
+          "iou_pct": 67.24843695345196,
+          "boundary_iou_pct": 49.07064273192718
+        }
+      },
+      "CVC-ColonDB": {
+        "jitter": {
+          "n": 76,
+          "dice_pct": 88.62301182922936,
+          "iou_pct": 80.58182428307194,
+          "boundary_iou_pct": 62.50605660178257
+        },
+        "loose30": {
+          "n": 76,
+          "dice_pct": 79.75145363817516,
+          "iou_pct": 68.50665809478565,
+          "boundary_iou_pct": 48.1627511923082
+        },
+        "point1": {
+          "n": 76,
+          "dice_pct": 62.69978091615537,
+          "iou_pct": 52.550365078632254,
+          "boundary_iou_pct": 35.53578980573057
+        }
+      },
+      "ETIS-LaribPolypDB": {
+        "jitter": {
+          "n": 196,
+          "dice_pct": 91.19598030846218,
+          "iou_pct": 84.53708571390057,
+          "boundary_iou_pct": 72.8277135833918
+        },
+        "loose30": {
+          "n": 196,
+          "dice_pct": 81.54524622773044,
+          "iou_pct": 70.64698475037157,
+          "boundary_iou_pct": 56.226761371477515
+        },
+        "point1": {
+          "n": 196,
+          "dice_pct": 65.80064230508097,
+          "iou_pct": 55.84067817698991,
+          "boundary_iou_pct": 44.400044733699175
+        }
+      }
+    },
+    "E4_sealed": {
+      "CVC-ClinicDB": {
+        "jitter": {
+          "n": 123,
+          "dice_pct": 89.28180472598109,
+          "iou_pct": 82.76668872796476,
+          "boundary_iou_pct": 66.32608634848523
+        },
+        "loose30": {
+          "n": 123,
+          "dice_pct": 79.81054315692779,
+          "iou_pct": 69.67657487602746,
+          "boundary_iou_pct": 48.50605005436008
+        },
+        "point1": {
+          "n": 123,
+          "dice_pct": 75.04217786203301,
+          "iou_pct": 63.81784174873637,
+          "boundary_iou_pct": 44.03015908470191
+        }
+      },
+      "CVC-ColonDB": {
+        "jitter": {
+          "n": 76,
+          "dice_pct": 89.27819403843242,
+          "iou_pct": 81.52434782958187,
+          "boundary_iou_pct": 64.19702734453662
+        },
+        "loose30": {
+          "n": 76,
+          "dice_pct": 81.81920073631275,
+          "iou_pct": 71.13917551690186,
+          "boundary_iou_pct": 51.27981311096298
+        },
+        "point1": {
+          "n": 76,
+          "dice_pct": 69.47111319019744,
+          "iou_pct": 58.17745089911879,
+          "boundary_iou_pct": 41.27857814267018
+        }
+      },
+      "ETIS-LaribPolypDB": {
+        "jitter": {
+          "n": 196,
+          "dice_pct": 90.06175556458835,
+          "iou_pct": 83.61894370640441,
+          "boundary_iou_pct": 73.2404297350432
+        },
+        "loose30": {
+          "n": 196,
+          "dice_pct": 82.43468717629945,
+          "iou_pct": 71.93863930871656,
+          "boundary_iou_pct": 57.2242276756686
+        },
+        "point1": {
+          "n": 196,
+          "dice_pct": 71.24670450293277,
+          "iou_pct": 60.78268507458444,
+          "boundary_iou_pct": 49.53031212826413
+        }
+      }
+    },
+    "E4_loose": {
+      "CVC-ClinicDB": {
+        "jitter": {
+          "n": 123,
+          "dice_pct": 89.03857003313959,
+          "iou_pct": 82.52559921245376,
+          "boundary_iou_pct": 65.98748473699342
+        },
+        "loose30": {
+          "n": 123,
+          "dice_pct": 82.36462574006936,
+          "iou_pct": 73.1358941776625,
+          "boundary_iou_pct": 53.18052754415411
+        },
+        "point1": {
+          "n": 123,
+          "dice_pct": 76.9206950271674,
+          "iou_pct": 66.44808525745555,
+          "boundary_iou_pct": 47.392500577796866
+        }
+      },
+      "CVC-ColonDB": {
+        "jitter": {
+          "n": 76,
+          "dice_pct": 89.17001352696461,
+          "iou_pct": 81.35970960085382,
+          "boundary_iou_pct": 64.20310638119487
+        },
+        "loose30": {
+          "n": 76,
+          "dice_pct": 82.64616730984847,
+          "iou_pct": 72.40177915695426,
+          "boundary_iou_pct": 52.769345500103505
+        },
+        "point1": {
+          "n": 76,
+          "dice_pct": 69.68075085881101,
+          "iou_pct": 58.58615278157302,
+          "boundary_iou_pct": 41.75972381775871
+        }
+      },
+      "ETIS-LaribPolypDB": {
+        "jitter": {
+          "n": 196,
+          "dice_pct": 90.09201744100193,
+          "iou_pct": 83.59696529070935,
+          "boundary_iou_pct": 72.9457835567329
+        },
+        "loose30": {
+          "n": 196,
+          "dice_pct": 83.87220858612865,
+          "iou_pct": 73.882958583343,
+          "boundary_iou_pct": 59.41854355379939
+        },
+        "point1": {
+          "n": 196,
+          "dice_pct": 71.91656611213823,
+          "iou_pct": 61.52711851207542,
+          "boundary_iou_pct": 50.52287203153871
+        }
+      }
+    },
+    "E4_distill": {
+      "CVC-ClinicDB": {
+        "jitter": {
+          "n": 123,
+          "dice_pct": 88.80767681139477,
+          "iou_pct": 82.32917819443612,
+          "boundary_iou_pct": 65.89675267625688
+        },
+        "loose30": {
+          "n": 123,
+          "dice_pct": 80.5683577535768,
+          "iou_pct": 70.67041477208738,
+          "boundary_iou_pct": 49.67513477909735
+        },
+        "point1": {
+          "n": 123,
+          "dice_pct": 71.93154217012062,
+          "iou_pct": 60.56690861170535,
+          "boundary_iou_pct": 41.79554118476314
+        }
+      },
+      "CVC-ColonDB": {
+        "jitter": {
+          "n": 76,
+          "dice_pct": 88.9968693287332,
+          "iou_pct": 81.15206736160278,
+          "boundary_iou_pct": 64.11712342304205
+        },
+        "loose30": {
+          "n": 76,
+          "dice_pct": 80.42132336364189,
+          "iou_pct": 69.70019248143494,
+          "boundary_iou_pct": 49.83437207553933
+        },
+        "point1": {
+          "n": 76,
+          "dice_pct": 68.67796734991141,
+          "iou_pct": 57.01373039370592,
+          "boundary_iou_pct": 40.01755991594047
+        }
+      },
+      "ETIS-LaribPolypDB": {
+        "jitter": {
+          "n": 196,
+          "dice_pct": 90.47604799223235,
+          "iou_pct": 84.0601662833201,
+          "boundary_iou_pct": 73.13333833406563
+        },
+        "loose30": {
+          "n": 196,
+          "dice_pct": 82.29672207555036,
+          "iou_pct": 71.63829529274392,
+          "boundary_iou_pct": 56.98602148210327
+        },
+        "point1": {
+          "n": 196,
+          "dice_pct": 70.66729223519901,
+          "iou_pct": 59.49629977256061,
+          "boundary_iou_pct": 48.15931088813983
+        }
+      }
+    },
+    "ConvLoRA": {
+      "CVC-ClinicDB": {
+        "jitter": {
+          "n": 123,
+          "dice_pct": 90.0585026076452,
+          "iou_pct": 83.5654054241624,
+          "boundary_iou_pct": 65.42251713778755
+        },
+        "loose30": {
+          "n": 123,
+          "dice_pct": 76.8425726592621,
+          "iou_pct": 65.35535891416812,
+          "boundary_iou_pct": 42.094078988680856
+        },
+        "point1": {
+          "n": 123,
+          "dice_pct": 77.5591636728444,
+          "iou_pct": 68.65491471120839,
+          "boundary_iou_pct": 49.85369853116415
+        }
+      },
+      "CVC-ColonDB": {
+        "jitter": {
+          "n": 76,
+          "dice_pct": 90.4469604862683,
+          "iou_pct": 83.01787213763006,
+          "boundary_iou_pct": 65.35960485882487
+        },
+        "loose30": {
+          "n": 76,
+          "dice_pct": 82.21859284132383,
+          "iou_pct": 71.29966368398925,
+          "boundary_iou_pct": 49.69831037803475
+        },
+        "point1": {
+          "n": 76,
+          "dice_pct": 65.93522328111268,
+          "iou_pct": 57.33475933111538,
+          "boundary_iou_pct": 40.681193822483294
+        }
+      },
+      "ETIS-LaribPolypDB": {
+        "jitter": {
+          "n": 196,
+          "dice_pct": 91.59085201681158,
+          "iou_pct": 85.24000756478486,
+          "boundary_iou_pct": 73.9980217083735
+        },
+        "loose30": {
+          "n": 196,
+          "dice_pct": 80.93916830487066,
+          "iou_pct": 69.79595279819054,
+          "boundary_iou_pct": 53.97181023689832
+        },
+        "point1": {
+          "n": 196,
+          "dice_pct": 67.51433274396152,
+          "iou_pct": 58.9393652926964,
+          "boundary_iou_pct": 46.82335758704282
+        }
+      }
+    }
+  }
+}

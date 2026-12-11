@@ -1,0 +1,15 @@
+{
+  "arm": "hard",
+  "epoch": 3,
+  "seed": 42,
+  "samples": {
+    "Kvasir": 700,
+    "COCO": 300
+  },
+  "eligible_kvasir_pixels": 38464417,
+  "selected_kvasir_pixels": 7693168,
+  "kvasir_samples_with_extra_loss": 700,
+  "mean_unweighted_extra_bce_per_kvasir": 0.4080233059956559,
+  "mean_added_loss_per_kvasir": 0.04080233059956559,
+  "ordered_images_and_boxes_sha256": "5fd8fcda5913b7f0c0e088f0a09a5c11744bd067fd492c816d543fb0cc5b9c7b"
+}

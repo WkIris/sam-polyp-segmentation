@@ -1,0 +1,170 @@
+=== START ALL STAGES: Fri Dec 11 10:20:02 CST 2026 ===
+>>> [Stage 1] WiSE-FT Curve + Point Prompt Audit: Fri Dec 11 10:20:02 CST 2026
+PASS: 2519 original hashes; 2 absent archival metadata files; train 700 + replay 300; val 150 + 100; no overlap with historical test IDs
+SKIP E0 (already completed)
+[WiSE_E3_a0.2] Kvasir 50/150
+[WiSE_E3_a0.2] Kvasir 100/150
+[WiSE_E3_a0.2] Kvasir 150/150
+[WiSE_E3_a0.2] COCO 50/100
+[WiSE_E3_a0.2] COCO 100/100
+DONE WiSE_E3_a0.2   | Kvasir jitter=88.74% (BIoU=56.56%) loose30=75.56% pt1=74.51% | COCO jitter=75.74% pt1=53.80% | 42.88s
+[WiSE_E3_a0.4] Kvasir 50/150
+[WiSE_E3_a0.4] Kvasir 100/150
+[WiSE_E3_a0.4] Kvasir 150/150
+[WiSE_E3_a0.4] COCO 50/100
+[WiSE_E3_a0.4] COCO 100/100
+DONE WiSE_E3_a0.4   | Kvasir jitter=91.99% (BIoU=62.27%) loose30=83.64% pt1=83.92% | COCO jitter=72.72% pt1=43.85% | 42.46s
+[WiSE_E3_a0.6] Kvasir 50/150
+[WiSE_E3_a0.6] Kvasir 100/150
+[WiSE_E3_a0.6] Kvasir 150/150
+[WiSE_E3_a0.6] COCO 50/100
+[WiSE_E3_a0.6] COCO 100/100
+DONE WiSE_E3_a0.6   | Kvasir jitter=92.75% (BIoU=64.40%) loose30=86.44% pt1=85.25% | COCO jitter=67.71% pt1=33.81% | 42.47s
+[WiSE_E3_a0.8] Kvasir 50/150
+[WiSE_E3_a0.8] Kvasir 100/150
+[WiSE_E3_a0.8] Kvasir 150/150
+[WiSE_E3_a0.8] COCO 50/100
+[WiSE_E3_a0.8] COCO 100/100
+DONE WiSE_E3_a0.8   | Kvasir jitter=93.27% (BIoU=65.77%) loose30=87.41% pt1=86.34% | COCO jitter=64.45% pt1=31.34% | 42.48s
+[E3] Kvasir 50/150
+[E3] Kvasir 100/150
+[E3] Kvasir 150/150
+[E3] COCO 50/100
+[E3] COCO 100/100
+DONE E3             | Kvasir jitter=93.35% (BIoU=65.81%) loose30=87.82% pt1=84.34% | COCO jitter=59.93% pt1=27.21% | 42.52s
+[E4_sealed] Kvasir 50/150
+[E4_sealed] Kvasir 100/150
+[E4_sealed] Kvasir 150/150
+[E4_sealed] COCO 50/100
+[E4_sealed] COCO 100/100
+DONE E4_sealed      | Kvasir jitter=93.76% (BIoU=66.83%) loose30=87.74% pt1=67.13% | COCO jitter=72.57% pt1=44.25% | 42.54s
+[E4_loose] Kvasir 50/150
+[E4_loose] Kvasir 100/150
+[E4_loose] Kvasir 150/150
+[E4_loose] COCO 50/100
+[E4_loose] COCO 100/100
+DONE E4_loose       | Kvasir jitter=93.50% (BIoU=66.63%) loose30=89.20% pt1=70.21% | COCO jitter=72.94% pt1=43.93% | 42.64s
+[Pure_loose] Kvasir 50/150
+[Pure_loose] Kvasir 100/150
+[Pure_loose] Kvasir 150/150
+[Pure_loose] COCO 50/100
+[Pure_loose] COCO 100/100
+DONE Pure_loose     | Kvasir jitter=93.69% (BIoU=67.20%) loose30=88.77% pt1=73.92% | COCO jitter=67.14% pt1=44.98% | 42.54s
+ALL STAGE 1 COMPLETE in 341.8s
+>>> [Stage 2] Domain-Aware MoE Router: Fri Dec 11 10:25:48 CST 2026
+PASS: 2519 original hashes; 2 absent archival metadata files; train 700 + replay 300; val 150 + 100; no overlap with historical test IDs
+Extracting frozen E0 descriptors on 1,000 train images (2 views = 2,000)...
+[Extract] 200/1000
+[Extract] 400/1000
+[Extract] 600/1000
+[Extract] 800/1000
+[Extract] 1000/1000
+Extracting frozen E0 descriptors on 250 val images...
+[Extract] 200/250
+Training PatchGate (single-pass, 148K params) and EmbGate (semantic, 50K params)...
+Router Audit: {'PatchGate_single_pass': {'params': 152193, 'kvasir_acc_pct': 100.0, 'coco_acc_pct': 99.0, 'overall_acc_pct': 99.6, 'auroc': 0.9998, 'kvasir_min_prob': 0.5020362734794617, 'coco_max_prob': 0.6947285532951355}, 'EmbGate_semantic': {'params': 50817, 'kvasir_acc_pct': 100.0, 'coco_acc_pct': 99.0, 'overall_acc_pct': 99.6, 'auroc': 0.9939333333333333, 'kvasir_min_prob': 0.7115854024887085, 'coco_max_prob': 0.9683778285980225}}
+DONE MoE_PatchHard_E4Loose     | Kvasir jitter=93.50% loose30=89.20% | COCO jitter=74.73% pt1=53.66% | GateAcc=99.60% (12.11ms)
+DONE MoE_PatchSoft_E4Loose     | Kvasir jitter=93.50% loose30=88.96% | COCO jitter=75.89% pt1=52.43% | GateAcc=99.60% (12.06ms)
+DONE MoE_PatchHard_PureLoose   | Kvasir jitter=93.69% loose30=88.77% | COCO jitter=74.66% pt1=53.60% | GateAcc=99.60% (11.79ms)
+DONE MoE_PatchHard_E3          | Kvasir jitter=93.35% loose30=87.82% | COCO jitter=74.44% pt1=53.34% | GateAcc=99.60% (12.45ms)
+DONE MoE_EmbHard_E4Loose       | Kvasir jitter=93.50% loose30=89.20% | COCO jitter=74.56% pt1=53.72% | GateAcc=99.60% (0.00ms)
+ALL STAGE 2 COMPLETE in 488.9s
+>>> [Stage 3] Label-Free Self-Distillation (E4-Distill): Fri Dec 11 10:34:02 CST 2026
+PASS: 2519 original hashes; 2 absent archival metadata files; train 700 + replay 300; val 150 + 100; no overlap with historical test IDs
+[E4_distill] epoch 1/3 step 1/1000 elapsed=1.4s
+[E4_distill] epoch 1/3 step 200/1000 elapsed=57.8s
+[E4_distill] epoch 1/3 step 400/1000 elapsed=114.3s
+[E4_distill] epoch 1/3 step 600/1000 elapsed=171.7s
+[E4_distill] epoch 1/3 step 800/1000 elapsed=228.2s
+[E4_distill] epoch 1/3 step 1000/1000 elapsed=284.7s
+[E4_distill_ep1] Kvasir 50/150
+[E4_distill_ep1] Kvasir 100/150
+[E4_distill_ep1] Kvasir 150/150
+[E4_distill_ep1] COCO 50/100
+[E4_distill_ep1] COCO 100/100
+DONE E4_distill ep1 | Kvasir jitter=93.42% loose30=88.23% | COCO jitter=70.58% pt1=41.90% | train=284.7s peak=3.98GiB
+[E4_distill] epoch 2/3 step 1/1000 elapsed=0.3s
+[E4_distill] epoch 2/3 step 200/1000 elapsed=56.2s
+[E4_distill] epoch 2/3 step 400/1000 elapsed=113.0s
+[E4_distill] epoch 2/3 step 600/1000 elapsed=169.7s
+[E4_distill] epoch 2/3 step 800/1000 elapsed=227.0s
+[E4_distill] epoch 2/3 step 1000/1000 elapsed=283.6s
+[E4_distill_ep2] Kvasir 50/150
+[E4_distill_ep2] Kvasir 100/150
+[E4_distill_ep2] Kvasir 150/150
+[E4_distill_ep2] COCO 50/100
+[E4_distill_ep2] COCO 100/100
+DONE E4_distill ep2 | Kvasir jitter=93.68% loose30=87.76% | COCO jitter=71.78% pt1=42.47% | train=283.6s peak=3.98GiB
+[E4_distill] epoch 3/3 step 1/1000 elapsed=0.3s
+[E4_distill] epoch 3/3 step 200/1000 elapsed=56.5s
+[E4_distill] epoch 3/3 step 400/1000 elapsed=112.6s
+[E4_distill] epoch 3/3 step 600/1000 elapsed=169.3s
+[E4_distill] epoch 3/3 step 800/1000 elapsed=226.3s
+[E4_distill] epoch 3/3 step 1000/1000 elapsed=283.3s
+[E4_distill_ep3] Kvasir 50/150
+[E4_distill_ep3] Kvasir 100/150
+[E4_distill_ep3] Kvasir 150/150
+[E4_distill_ep3] COCO 50/100
+[E4_distill_ep3] COCO 100/100
+DONE E4_distill ep3 | Kvasir jitter=93.60% loose30=88.38% | COCO jitter=73.16% pt1=47.12% | train=283.3s peak=3.98GiB
+ALL STAGE 3 COMPLETE in 978.1s
+>>> [Stage 4] Conv-LoRA (ICLR 2024): Fri Dec 11 10:50:27 CST 2026
+PASS: 2519 original hashes; 2 absent archival metadata files; train 700 + replay 300; val 150 + 100; no overlap with historical test IDs
+Conv-LoRA trainable parameters: 4,208,148 (+2,352 over standard E3)
+[Conv-LoRA] epoch 1/5 step 1/700 lr=1.00e-04 elapsed=0.9s
+[Conv-LoRA] epoch 1/5 step 200/700 lr=9.93e-05 elapsed=55.9s
+[Conv-LoRA] epoch 1/5 step 400/700 lr=9.71e-05 elapsed=111.5s
+[Conv-LoRA] epoch 1/5 step 600/700 lr=9.36e-05 elapsed=166.9s
+[Conv-LoRA] epoch 1/5 step 700/700 lr=9.14e-05 elapsed=194.7s
+[ConvLoRA_ep1] Kvasir 50/150
+[ConvLoRA_ep1] Kvasir 100/150
+[ConvLoRA_ep1] Kvasir 150/150
+[ConvLoRA_ep1] COCO 50/100
+[ConvLoRA_ep1] COCO 100/100
+DONE Conv-LoRA ep1 | Kvasir jitter=90.55% (BIoU=59.12%) loose30=82.87% | COCO jitter=68.58% | best=ep1 (90.55%) | 194.7s
+[Conv-LoRA] epoch 2/5 step 1/700 lr=9.14e-05 elapsed=0.3s
+[Conv-LoRA] epoch 2/5 step 200/700 lr=8.61e-05 elapsed=55.4s
+[Conv-LoRA] epoch 2/5 step 400/700 lr=7.98e-05 elapsed=111.0s
+[Conv-LoRA] epoch 2/5 step 600/700 lr=7.27e-05 elapsed=166.9s
+[Conv-LoRA] epoch 2/5 step 700/700 lr=6.89e-05 elapsed=194.7s
+[ConvLoRA_ep2] Kvasir 50/150
+[ConvLoRA_ep2] Kvasir 100/150
+[ConvLoRA_ep2] Kvasir 150/150
+[ConvLoRA_ep2] COCO 50/100
+[ConvLoRA_ep2] COCO 100/100
+DONE Conv-LoRA ep2 | Kvasir jitter=92.10% (BIoU=63.63%) loose30=80.43% | COCO jitter=65.13% | best=ep2 (92.10%) | 194.7s
+[Conv-LoRA] epoch 3/5 step 1/700 lr=6.89e-05 elapsed=0.3s
+[Conv-LoRA] epoch 3/5 step 200/700 lr=6.10e-05 elapsed=55.7s
+[Conv-LoRA] epoch 3/5 step 400/700 lr=5.30e-05 elapsed=111.1s
+[Conv-LoRA] epoch 3/5 step 600/700 lr=4.50e-05 elapsed=166.5s
+[Conv-LoRA] epoch 3/5 step 700/700 lr=4.11e-05 elapsed=194.2s
+[ConvLoRA_ep3] Kvasir 50/150
+[ConvLoRA_ep3] Kvasir 100/150
+[ConvLoRA_ep3] Kvasir 150/150
+[ConvLoRA_ep3] COCO 50/100
+[ConvLoRA_ep3] COCO 100/100
+DONE Conv-LoRA ep3 | Kvasir jitter=92.62% (BIoU=65.14%) loose30=81.03% | COCO jitter=67.23% | best=ep3 (92.62%) | 194.2s
+[Conv-LoRA] epoch 4/5 step 1/700 lr=4.11e-05 elapsed=0.3s
+[Conv-LoRA] epoch 4/5 step 200/700 lr=3.37e-05 elapsed=55.6s
+[Conv-LoRA] epoch 4/5 step 400/700 lr=2.69e-05 elapsed=111.1s
+[Conv-LoRA] epoch 4/5 step 600/700 lr=2.11e-05 elapsed=166.6s
+[Conv-LoRA] epoch 4/5 step 700/700 lr=1.86e-05 elapsed=194.5s
+[ConvLoRA_ep4] Kvasir 50/150
+[ConvLoRA_ep4] Kvasir 100/150
+[ConvLoRA_ep4] Kvasir 150/150
+[ConvLoRA_ep4] COCO 50/100
+[ConvLoRA_ep4] COCO 100/100
+DONE Conv-LoRA ep4 | Kvasir jitter=92.92% (BIoU=65.62%) loose30=83.30% | COCO jitter=66.19% | best=ep4 (92.92%) | 194.5s
+[Conv-LoRA] epoch 5/5 step 1/700 lr=1.86e-05 elapsed=0.3s
+[Conv-LoRA] epoch 5/5 step 200/700 lr=1.45e-05 elapsed=55.6s
+[Conv-LoRA] epoch 5/5 step 400/700 lr=1.16e-05 elapsed=111.4s
+[Conv-LoRA] epoch 5/5 step 600/700 lr=1.02e-05 elapsed=166.2s
+[Conv-LoRA] epoch 5/5 step 700/700 lr=1.00e-05 elapsed=193.8s
+[ConvLoRA_ep5] Kvasir 50/150
+[ConvLoRA_ep5] Kvasir 100/150
+[ConvLoRA_ep5] Kvasir 150/150
+[ConvLoRA_ep5] COCO 50/100
+[ConvLoRA_ep5] COCO 100/100
+DONE Conv-LoRA ep5 | Kvasir jitter=93.29% (BIoU=66.96%) loose30=85.10% | COCO jitter=67.00% | best=ep5 (93.29%) | 193.8s
+ALL STAGE 4 COMPLETE in 1183.2s
+=== ALL 4 STAGES COMPLETE: Fri Dec 11 11:10:16 CST 2026 ===

@@ -1,0 +1,6 @@
+{
+  "validation_rows": 300,
+  "matching_reload_rows": 2,
+  "best_epoch": 3,
+  "last_epoch": 5
+}
