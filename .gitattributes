@@ -1,0 +1,15 @@
+# The audit compares SHA-256 of the training code and the submitted files.
+followup/** -text whitespace=cr-at-eol
+sam_polyp/*.py text eol=lf
+opt_suite_20261211/*.py text eol=lf
+ops/e4_loose_prompts.py text eol=lf
+exports/课程最终版/** -text whitespace=cr-at-eol
+exports/期末提交/补充统计/** -text whitespace=cr-at-eol
+exports/单模型补充分析_20261213/** -text whitespace=cr-at-eol
+*.pt binary
+*.zip binary
+*.pptx binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.csv whitespace=cr-at-eol

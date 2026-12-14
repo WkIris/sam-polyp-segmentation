@@ -1,0 +1,21 @@
+{
+  "dataset": "COCO val",
+  "image": 429109,
+  "annotation": 169570,
+  "model": "E3",
+  "device": "cpu",
+  "precision": "fp32",
+  "torch": "2.9.1+cu128",
+  "point": [
+    94.0,
+    216.0
+  ],
+  "shape": [
+    427,
+    640
+  ],
+  "max_abs_logit_error": 0.0,
+  "different_mask_pixels": 0,
+  "iou": 0.32046902409749795,
+  "archived_iou": 0.32046902409749795
+}

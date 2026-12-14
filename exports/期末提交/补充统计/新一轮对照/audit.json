@@ -1,0 +1,52 @@
+{
+  "all_six_verified": true,
+  "tensors_checked": true,
+  "verified": [
+    "mixed",
+    "boxes",
+    "mask",
+    "dual",
+    "linear",
+    "conv"
+  ],
+  "arms": {
+    "mixed": {
+      "status": "verified",
+      "verified_epochs": 3,
+      "required_epochs": 3,
+      "final_sha256": "d970fa058832c27d8769b1bcdacff1016e64233192d5954fece777a09268a670"
+    },
+    "boxes": {
+      "status": "verified",
+      "verified_epochs": 3,
+      "required_epochs": 3,
+      "final_sha256": "e122b4af899d3f3cf23026ff9541dee72c907029057017a7eec8186b89a948ae"
+    },
+    "mask": {
+      "status": "verified",
+      "verified_epochs": 3,
+      "required_epochs": 3,
+      "final_sha256": "048e8b0218a1358ca7c436d3d489be6dc12f618a5ddd50529279557cf41322d4"
+    },
+    "dual": {
+      "status": "verified",
+      "verified_epochs": 3,
+      "required_epochs": 3,
+      "final_sha256": "77942f1cdfbcf4314801ff5e17642ea761bea378ac95b0c46fe76fe1c93aae3f"
+    },
+    "linear": {
+      "status": "verified",
+      "verified_epochs": 5,
+      "required_epochs": 5,
+      "selected_epoch": 5,
+      "final_sha256": "2aa4ca966210e2205aedccbfe9f01f20df2d50c95ce2bcbe12f74582fc13e6d1"
+    },
+    "conv": {
+      "status": "verified",
+      "verified_epochs": 5,
+      "required_epochs": 5,
+      "selected_epoch": 5,
+      "final_sha256": "74637ed768d09ad679bd1c9bfc54fee4acbc445ed138a0362e41460899cd376d"
+    }
+  }
+}

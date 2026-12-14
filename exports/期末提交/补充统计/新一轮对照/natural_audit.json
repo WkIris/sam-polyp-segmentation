@@ -1,0 +1,152 @@
+{
+  "COCO": {
+    "n": 100,
+    "misrouted": [
+      "457262"
+    ],
+    "count": 1,
+    "reload_differences": {
+      "E0": {
+        "jitter": {
+          "n": 100,
+          "mean_abs_pp": 0.0004487030555309635,
+          "max_abs_pp": 0.027322404371576958,
+          "largest_image": "323202",
+          "over_one_pp": []
+        },
+        "point1": {
+          "n": 100,
+          "mean_abs_pp": 2.096431683284994e-05,
+          "max_abs_pp": 0.002096431683284994,
+          "largest_image": "136355",
+          "over_one_pp": []
+        }
+      },
+      "E4": {
+        "jitter": {
+          "n": 100,
+          "mean_abs_pp": 0.0,
+          "max_abs_pp": 0.0,
+          "largest_image": "10583",
+          "over_one_pp": []
+        },
+        "point1": {
+          "n": 100,
+          "mean_abs_pp": 0.0007538778736681587,
+          "max_abs_pp": 0.03362927091740686,
+          "largest_image": "437110",
+          "over_one_pp": []
+        }
+      },
+      "loose": {
+        "jitter": {
+          "n": 100,
+          "mean_abs_pp": 3.8956496965358335e-05,
+          "max_abs_pp": 0.002679087204193742,
+          "largest_image": "156372",
+          "over_one_pp": []
+        },
+        "point1": {
+          "n": 100,
+          "mean_abs_pp": 0.00046867974570857784,
+          "max_abs_pp": 0.017763378086985138,
+          "largest_image": "263463",
+          "over_one_pp": []
+        }
+      },
+      "boxes": {
+        "jitter": {
+          "n": 100,
+          "mean_abs_pp": 0.0,
+          "max_abs_pp": 0.0,
+          "largest_image": "10583",
+          "over_one_pp": []
+        },
+        "point1": {
+          "n": 100,
+          "mean_abs_pp": 0.0,
+          "max_abs_pp": 0.0,
+          "largest_image": "10583",
+          "over_one_pp": []
+        }
+      },
+      "mixed": {
+        "jitter": {
+          "n": 100,
+          "mean_abs_pp": 0.0,
+          "max_abs_pp": 0.0,
+          "largest_image": "10583",
+          "over_one_pp": []
+        },
+        "point1": {
+          "n": 100,
+          "mean_abs_pp": 0.0,
+          "max_abs_pp": 0.0,
+          "largest_image": "10583",
+          "over_one_pp": []
+        }
+      },
+      "mask": {
+        "jitter": {
+          "n": 100,
+          "mean_abs_pp": 0.0,
+          "max_abs_pp": 0.0,
+          "largest_image": "10583",
+          "over_one_pp": []
+        },
+        "point1": {
+          "n": 100,
+          "mean_abs_pp": 0.0,
+          "max_abs_pp": 0.0,
+          "largest_image": "10583",
+          "over_one_pp": []
+        }
+      },
+      "dual": {
+        "jitter": {
+          "n": 100,
+          "mean_abs_pp": 0.0,
+          "max_abs_pp": 0.0,
+          "largest_image": "10583",
+          "over_one_pp": []
+        },
+        "point1": {
+          "n": 100,
+          "mean_abs_pp": 0.0,
+          "max_abs_pp": 0.0,
+          "largest_image": "10583",
+          "over_one_pp": []
+        }
+      }
+    }
+  },
+  "Pet": {
+    "n": 111,
+    "misrouted": [
+      "Bengal_193",
+      "Birman_8",
+      "Bombay_205",
+      "Bombay_31",
+      "British_Shorthair_72",
+      "Egyptian_Mau_223",
+      "Egyptian_Mau_78",
+      "Maine_Coon_64",
+      "Persian_44",
+      "Ragdoll_5",
+      "Ragdoll_81",
+      "beagle_47",
+      "great_pyrenees_52",
+      "great_pyrenees_92",
+      "keeshond_6",
+      "pomeranian_6",
+      "pomeranian_69",
+      "pug_198",
+      "saint_bernard_66",
+      "samoyed_39",
+      "staffordshire_bull_terrier_37",
+      "yorkshire_terrier_24"
+    ],
+    "count": 22,
+    "reload_differences": {}
+  }
+}

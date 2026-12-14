@@ -1,0 +1,1620 @@
+{
+  "all_verified": true,
+  "errors": [],
+  "totals": {
+    "steps": 36000,
+    "decoder_calls": 38700,
+    "validation_rows": 37800,
+    "verified_runs": 12,
+    "verified_epochs": 36,
+    "paired_losses": 2700
+  },
+  "environment": {
+    "torch": "2.9.1+cu128",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "cuda": "12.8"
+  },
+  "inputs": {
+    "smoke": false,
+    "steps": 1000,
+    "epochs": 3,
+    "selection": "fixed last epoch",
+    "initial": "8a73a44f71e370fb1c82af86b1a878ce2cd2c0dfa6bde9fa04d411d741358990",
+    "input_hash": "250bfaa77441f2c5e7b5fb1565d407739d77f201798d8d4f800d71638ed13d05",
+    "base_sha256": "ec2df62732614e57411cdcf32a23ffdf28910380d03139ee0f4fcbe91eb8c912",
+    "sam_revision": "6fdee8f2727f4506cfbbe553e23b895e27956588",
+    "train_precision": "bf16",
+    "val_precision": "fp32",
+    "lr": 1e-05,
+    "weight_decay": 0.01,
+    "model_code": "6d1a653a74a65df0022ec78f6b1f6dd5b97f365d4c1078e3ca5bbe6d3b858314",
+    "trainer": "4b2672ef58533890cab0b3e414e7a75529bc549eefdaecb0ce45640aae957c76",
+    "distill_code": "be4bf6cc42e88ae7ec2760bcc84025007f07010368fe0058ebf0342e23210c75"
+  },
+  "comparisons": {
+    "boxes-normal": {
+      "polyp": {
+        "delta_pp": {
+          "42": -0.14061987835847845,
+          "2026": 0.2389543456147436,
+          "3407": -0.13736646036473132
+        },
+        "mean_pp": -0.013010664369488723,
+        "sd_pp": 0.21821416286397688,
+        "positive": 1,
+        "negative": 2
+      },
+      "edge": {
+        "delta_pp": {
+          "42": -0.32198547995548665,
+          "2026": 1.2700121738855898,
+          "3407": -0.1925583861870166
+        },
+        "mean_pp": 0.25182276924769553,
+        "sd_pp": 0.8841493600845902,
+        "positive": 1,
+        "negative": 2
+      },
+      "wide": {
+        "delta_pp": {
+          "42": 1.631671808518817,
+          "2026": 2.6405966771871903,
+          "3407": 1.874282247648324
+        },
+        "mean_pp": 2.048850244451444,
+        "sd_pp": 0.5266287466377657,
+        "positive": 3,
+        "negative": 0
+      },
+      "polyp_point": {
+        "delta_pp": {
+          "42": -4.182581736199964,
+          "2026": -0.6870284251352814,
+          "3407": -0.8422210969693253
+        },
+        "mean_pp": -1.9039437527681902,
+        "sd_pp": 1.9748834107362547,
+        "positive": 0,
+        "negative": 3
+      },
+      "object": {
+        "delta_pp": {
+          "42": 0.3043759217836737,
+          "2026": -0.37224346024989075,
+          "3407": -0.32966459852703167
+        },
+        "mean_pp": -0.1325107123310829,
+        "sd_pp": 0.378953411605562,
+        "positive": 1,
+        "negative": 2
+      },
+      "small": {
+        "delta_pp": {
+          "42": 1.0465260720794873,
+          "2026": -0.653694564478144,
+          "3407": 0.16204520684355828
+        },
+        "mean_pp": 0.1849589048149672,
+        "sd_pp": 0.8503418908945701,
+        "positive": 2,
+        "negative": 1
+      },
+      "point": {
+        "delta_pp": {
+          "42": -0.8454483794446475,
+          "2026": -0.19350142455538588,
+          "3407": 0.48196687151895645
+        },
+        "mean_pp": -0.1856609774936923,
+        "sd_pp": 0.6637423570786237,
+        "positive": 1,
+        "negative": 2
+      }
+    },
+    "mixed-boxes": {
+      "polyp": {
+        "delta_pp": {
+          "42": -0.14884200848487694,
+          "2026": -0.3382508607007253,
+          "3407": -0.21418247496251297
+        },
+        "mean_pp": -0.23375844804937174,
+        "sd_pp": 0.09620988704989906,
+        "positive": 0,
+        "negative": 3
+      },
+      "edge": {
+        "delta_pp": {
+          "42": -0.3701724987676869,
+          "2026": -0.6893830786839459,
+          "3407": -0.5554157566780589
+        },
+        "mean_pp": -0.5383237780432305,
+        "sd_pp": 0.16029020675904895,
+        "positive": 0,
+        "negative": 3
+      },
+      "wide": {
+        "delta_pp": {
+          "42": 0.15631360043094844,
+          "2026": 1.174325184399109,
+          "3407": 0.10798179840368505
+        },
+        "mean_pp": 0.47954019441124746,
+        "sd_pp": 0.6021865387951852,
+        "positive": 3,
+        "negative": 0
+      },
+      "polyp_point": {
+        "delta_pp": {
+          "42": 17.12374999302243,
+          "2026": 12.47819537061487,
+          "3407": 17.757901153783834
+        },
+        "mean_pp": 15.786615505807044,
+        "sd_pp": 2.8826671273115307,
+        "positive": 3,
+        "negative": 0
+      },
+      "object": {
+        "delta_pp": {
+          "42": -2.2783051578977904,
+          "2026": -1.2754261620731313,
+          "3407": -1.208627563555467
+        },
+        "mean_pp": -1.5874529611754629,
+        "sd_pp": 0.5992270700477659,
+        "positive": 0,
+        "negative": 3
+      },
+      "small": {
+        "delta_pp": {
+          "42": -2.618867982474427,
+          "2026": -1.6125421863736022,
+          "3407": -1.2987307268361832
+        },
+        "mean_pp": -1.843380298561404,
+        "sd_pp": 0.6896776558362897,
+        "positive": 0,
+        "negative": 3
+      },
+      "point": {
+        "delta_pp": {
+          "42": 10.766069136774142,
+          "2026": 8.694576156421427,
+          "3407": 11.034399997979506
+        },
+        "mean_pp": 10.165015097058358,
+        "sd_pp": 1.2804855998311342,
+        "positive": 3,
+        "negative": 0
+      }
+    },
+    "joint-mixed": {
+      "polyp": {
+        "delta_pp": {
+          "42": 0.013760265600140542,
+          "2026": 0.26013261330101045,
+          "3407": -0.0516749081100869
+        },
+        "mean_pp": 0.0740726569303547,
+        "sd_pp": 0.1644207134551777,
+        "positive": 2,
+        "negative": 1
+      },
+      "edge": {
+        "delta_pp": {
+          "42": 0.16236881225670174,
+          "2026": 0.44066313257926026,
+          "3407": 0.090530292052037
+        },
+        "mean_pp": 0.23118741229599968,
+        "sd_pp": 0.18493309949125422,
+        "positive": 3,
+        "negative": 0
+      },
+      "wide": {
+        "delta_pp": {
+          "42": -0.10077719036355859,
+          "2026": -0.3741370703411917,
+          "3407": 0.21644258802956529
+        },
+        "mean_pp": -0.08615722422506167,
+        "sd_pp": 0.29556114558200663,
+        "positive": 1,
+        "negative": 2
+      },
+      "polyp_point": {
+        "delta_pp": {
+          "42": 1.0877869478997013,
+          "2026": -0.642007769394553,
+          "3407": -8.991527961720266
+        },
+        "mean_pp": -2.8485829277383723,
+        "sd_pp": 5.389793846603679,
+        "positive": 1,
+        "negative": 2
+      },
+      "object": {
+        "delta_pp": {
+          "42": 1.5759829282965683,
+          "2026": 0.30670697757412313,
+          "3407": 0.11673310389819846
+        },
+        "mean_pp": 0.66647433658963,
+        "sd_pp": 0.7933643091048479,
+        "positive": 3,
+        "negative": 0
+      },
+      "small": {
+        "delta_pp": {
+          "42": 2.1171433430025814,
+          "2026": 0.34582635245836,
+          "3407": 0.7717308928497602
+        },
+        "mean_pp": 1.0782335294369005,
+        "sd_pp": 0.9245803750479517,
+        "positive": 3,
+        "negative": 0
+      },
+      "point": {
+        "delta_pp": {
+          "42": -1.0270135841524706,
+          "2026": 4.363622649991008,
+          "3407": 1.7187932153293843
+        },
+        "mean_pp": 1.6851340937226407,
+        "sd_pp": 2.695475738077724,
+        "positive": 2,
+        "negative": 1
+      }
+    },
+    "joint-boxes": {
+      "polyp": {
+        "delta_pp": {
+          "42": -0.1350817428847364,
+          "2026": -0.07811824739971485,
+          "3407": -0.2658573830725999
+        },
+        "mean_pp": -0.15968579111901704,
+        "sd_pp": 0.0962575459791937,
+        "positive": 0,
+        "negative": 3
+      },
+      "edge": {
+        "delta_pp": {
+          "42": -0.20780368651098513,
+          "2026": -0.24871994610468562,
+          "3407": -0.46488546462602187
+        },
+        "mean_pp": -0.30713636574723086,
+        "sd_pp": 0.13813804227144566,
+        "positive": 0,
+        "negative": 3
+      },
+      "wide": {
+        "delta_pp": {
+          "42": 0.05553641006738985,
+          "2026": 0.8001881140579172,
+          "3407": 0.32442438643325033
+        },
+        "mean_pp": 0.3933829701861858,
+        "sd_pp": 0.3770848774068074,
+        "positive": 3,
+        "negative": 0
+      },
+      "polyp_point": {
+        "delta_pp": {
+          "42": 18.21153694092213,
+          "2026": 11.836187601220317,
+          "3407": 8.766373192063568
+        },
+        "mean_pp": 12.938032578068672,
+        "sd_pp": 4.818020996783061,
+        "positive": 3,
+        "negative": 0
+      },
+      "object": {
+        "delta_pp": {
+          "42": -0.7023222296012221,
+          "2026": -0.9687191844990082,
+          "3407": -1.0918944596572686
+        },
+        "mean_pp": -0.920978624585833,
+        "sd_pp": 0.19912559203509703,
+        "positive": 0,
+        "negative": 3
+      },
+      "small": {
+        "delta_pp": {
+          "42": -0.5017246394718455,
+          "2026": -1.2667158339152422,
+          "3407": -0.526999833986423
+        },
+        "mean_pp": -0.7651467691245036,
+        "sd_pp": 0.43455535197570583,
+        "positive": 0,
+        "negative": 3
+      },
+      "point": {
+        "delta_pp": {
+          "42": 9.739055552621672,
+          "2026": 13.058198806412435,
+          "3407": 12.75319321330889
+        },
+        "mean_pp": 11.850149190780998,
+        "sd_pp": 1.8346101397200714,
+        "positive": 3,
+        "negative": 0
+      }
+    }
+  },
+  "runs": {
+    "42_normal": {
+      "status": "verified",
+      "epochs": [
+        {
+          "steps": 1000,
+          "decoder_calls": 1000,
+          "samples": {
+            "Kvasir_box": 700,
+            "COCO_box": 300
+          },
+          "loose_changed": 0,
+          "loss_mean": 0.1827579507753253,
+          "trace_sha256": "07cd23b0f2cc9e547f3f3b929628ffcc433587da473f0a6b10ab261de71d0af6",
+          "order_sha256": "723b8656536b5ab3789129a00e30e3cf4e26d265ad4a46452505ae37f781f5c1",
+          "epoch": 1,
+          "scores_pct": {
+            "polyp": 93.51606961751666,
+            "edge": 66.17045369643854,
+            "wide": 86.65432987043312,
+            "polyp_point": 75.71607892052485,
+            "object": 70.77680719929936,
+            "small": 67.17209926931073,
+            "point": 40.42078838641953
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "071b3fc7be91d052686b4ec3e2bb6d26ee3322dabd42d02f31dfdad65209b0a6",
+          "tensors_sha256": {
+            "image_encoder": "693b8449b4b876ec1d281845460f12c41c7b127bdce05f4c40f42fcd860b4639",
+            "mask_decoder": "074944a945bba01278dcc01f7923f362cfc4b702b2ebf058c210584dc606f04c"
+          },
+          "train_sha256": "8a153db20b7166f16692ea3941b31b534e9c4bf48a533207f77d7232a208f223",
+          "val_sha256": "8650952cc4960578ff68f3d433d0287385502b7f99dc908a12c40b2ac8e1cb63",
+          "train_seconds": 671.373363199993,
+          "peak_gib": 3.6223678588867188
+        },
+        {
+          "steps": 1000,
+          "decoder_calls": 1000,
+          "samples": {
+            "COCO_box": 300,
+            "Kvasir_box": 700
+          },
+          "loose_changed": 0,
+          "loss_mean": 0.16350653125159442,
+          "trace_sha256": "d8ae75494d161233e9b2690e22d0539ea49605bb467203422e9a4b336eeebafe",
+          "order_sha256": "ac7c6371928d94ad1565a41d5728e1fb1d43b52392e1df1574e3acdd4ad9e996",
+          "epoch": 2,
+          "scores_pct": {
+            "polyp": 93.57621467327957,
+            "edge": 66.40674392729767,
+            "wide": 85.95692224532937,
+            "polyp_point": 76.68113572875286,
+            "object": 72.03188162489108,
+            "small": 68.60625682599174,
+            "point": 42.39550507364247
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "1cfa36210a5338e3cf4044f0874d6779e5e8df3cbd3dd3b871090b651c1afb6a",
+          "tensors_sha256": {
+            "image_encoder": "650c9072d35fb7e12299302120e0633f8cb5d34d8f5bd53fa09aca5dc310ce9f",
+            "mask_decoder": "cc4ae88c84a0a0658031415ff761dba2807b632c9b6a916bfc04fea413b32527"
+          },
+          "train_sha256": "6247356aa88a5a7b48783551128ff943e0491b499e43a40ff2c152a26b89b4a5",
+          "val_sha256": "f13d05518860909697420cf86adcbe2a1863215f0ecc54f35c8d41d48752ca62",
+          "train_seconds": 675.4005380000453,
+          "peak_gib": 3.6223678588867188
+        },
+        {
+          "steps": 1000,
+          "decoder_calls": 1000,
+          "samples": {
+            "Kvasir_box": 700,
+            "COCO_box": 300
+          },
+          "loose_changed": 0,
+          "loss_mean": 0.15094714190624653,
+          "trace_sha256": "21328f79a3df85135237dd36bfc6fd290f08483eb7a16841d52c3ace4a6edaa8",
+          "order_sha256": "7eb5219dd4f8f4abce519a67f62f1926e9a3de4dfaca3610138856503f3bfc39",
+          "epoch": 3,
+          "scores_pct": {
+            "polyp": 93.659703401114,
+            "edge": 66.7767801397898,
+            "wide": 87.48368202351544,
+            "polyp_point": 71.71042965173456,
+            "object": 72.52079821129166,
+            "small": 69.37160231920127,
+            "point": 43.52740038286401
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "3805d57fa9b77d7365d13d5a68cb7e68acb342ddc1a2f6d62e8efdc3f7256f83",
+          "tensors_sha256": {
+            "image_encoder": "9793425b08be0e0ca591c7fb7a5ddc24d2b4420a1bfd357566f8dce5dd0e5487",
+            "mask_decoder": "8cf7f256d54ac9bbff7c8cc6f877deadda7541a06b88cf9b59b4978ec6aa89e8"
+          },
+          "train_sha256": "8b04f00b1db5408c141f6bf3071dd579fc5ebd7e45535cf9713629a5938d8336",
+          "val_sha256": "d607ec761b0fba2a3c04dfff38d5eaada3a934ca118f3b946ad0f082881b4181",
+          "train_seconds": 678.4438076999504,
+          "peak_gib": 3.6223678588867188
+        }
+      ]
+    },
+    "42_boxes": {
+      "status": "verified",
+      "epochs": [
+        {
+          "steps": 1000,
+          "decoder_calls": 1000,
+          "samples": {
+            "Kvasir_box": 700,
+            "COCO_box": 300
+          },
+          "loose_changed": 166,
+          "loss_mean": 0.19385178967379033,
+          "trace_sha256": "c6269946084d9bbc4a60be7c08e1d10eaf0a77000922e7582febbcc0d4fe3b1e",
+          "order_sha256": "723b8656536b5ab3789129a00e30e3cf4e26d265ad4a46452505ae37f781f5c1",
+          "epoch": 1,
+          "scores_pct": {
+            "polyp": 93.50403269140449,
+            "edge": 66.01626725159879,
+            "wide": 87.96827067661651,
+            "polyp_point": 72.4356824764719,
+            "object": 71.1007391640063,
+            "small": 68.12855976563638,
+            "point": 39.18329470760594
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "649a3e4053e1edf00f25fba6dc8ba32c54d32c407b25305467960928b1f1f21c",
+          "tensors_sha256": {
+            "image_encoder": "ba49486efab298847259831d212d71517007e842876a2dd80fb9507df7a02af5",
+            "mask_decoder": "db94abb79db6d8bb11b5d513a2d571b1a3bad5d5da73b2e4d2ff8071dd37aeb8"
+          },
+          "train_sha256": "fd67957760057363ff63f216a49abe96cc20f2aee6347625d144d5faafe5f11d",
+          "val_sha256": "2ebefa4f7b78df665c629d3cbecad88a9ccbf003fa57709fff61e1c2e230074d",
+          "train_seconds": 718.7669726999011,
+          "peak_gib": 3.6223678588867188
+        },
+        {
+          "steps": 1000,
+          "decoder_calls": 1000,
+          "samples": {
+            "COCO_box": 300,
+            "Kvasir_box": 700
+          },
+          "loose_changed": 175,
+          "loss_mean": 0.17469204524718224,
+          "trace_sha256": "caa58e278afbcb27a2645f0e27d45fb43c591df0e1a8f26992d7ed7c835e0e83",
+          "order_sha256": "ac7c6371928d94ad1565a41d5728e1fb1d43b52392e1df1574e3acdd4ad9e996",
+          "epoch": 2,
+          "scores_pct": {
+            "polyp": 93.61281388188235,
+            "edge": 66.40557846528716,
+            "wide": 88.29809517148594,
+            "polyp_point": 70.57532992498994,
+            "object": 72.51973809793482,
+            "small": 69.87920165079241,
+            "point": 42.44972769020411
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "b51ffa54da3669afc631b3301ce5bc54256aa788495774da6f51ee8e231ab9c1",
+          "tensors_sha256": {
+            "image_encoder": "05d50800d45d714e1d2d9deefaadfcf164c5e9d17d238569042ca3539deb15e0",
+            "mask_decoder": "e52210f25a47629c439cccf235496503e033405aaf26dd231da670a175e981a7"
+          },
+          "train_sha256": "3a0cce86929ad0d324631ecdb5562252436e7c226f2b30b821445053b04779e2",
+          "val_sha256": "169f2b345c662ef5efd60ef7811f121dc446fe2a9860f9ba006b339a74ed452b",
+          "train_seconds": 678.3080866999226,
+          "peak_gib": 3.6223678588867188
+        },
+        {
+          "steps": 1000,
+          "decoder_calls": 1000,
+          "samples": {
+            "Kvasir_box": 700,
+            "COCO_box": 300
+          },
+          "loose_changed": 162,
+          "loss_mean": 0.15943041705340147,
+          "trace_sha256": "39ebb7d0ee52ccb7c9431396fca6bb34c7bc3b35b328faa19768b5b8caa9b65e",
+          "order_sha256": "7eb5219dd4f8f4abce519a67f62f1926e9a3de4dfaca3610138856503f3bfc39",
+          "epoch": 3,
+          "scores_pct": {
+            "polyp": 93.51908352275552,
+            "edge": 66.45479465983432,
+            "wide": 89.11535383203426,
+            "polyp_point": 67.5278479155346,
+            "object": 72.82517413307534,
+            "small": 70.41812839128076,
+            "point": 42.68195200341936
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "e122b4af899d3f3cf23026ff9541dee72c907029057017a7eec8186b89a948ae",
+          "tensors_sha256": {
+            "image_encoder": "acfe579931341053f90c2bdec8644376900cb4e3af9c1bb2dd0e6c64e6c35814",
+            "mask_decoder": "4e8ac448e07063796a678432db56710f377af04ebf183e5f0dbe77b0ad427c80"
+          },
+          "train_sha256": "41ee3491a24bbcc046ad5d44aa25419f4c0db3a9a1cb9067b8072ef4155c6470",
+          "val_sha256": "021418fa26ae23f40bfb0b219bd6396af02645bbb24476be571097d713793c87",
+          "train_seconds": 669.7929471000098,
+          "peak_gib": 3.6223678588867188
+        }
+      ]
+    },
+    "42_mixed": {
+      "status": "verified",
+      "epochs": [
+        {
+          "steps": 1000,
+          "decoder_calls": 1000,
+          "samples": {
+            "Kvasir_box": 700,
+            "COCO_point": 150,
+            "COCO_box": 150
+          },
+          "loose_changed": 166,
+          "loss_mean": 0.26297354846075177,
+          "trace_sha256": "c1a0c9cc1306348c26879410bca34641ae46aa5b0a8c925cd5b25dfcccc6df9b",
+          "order_sha256": "723b8656536b5ab3789129a00e30e3cf4e26d265ad4a46452505ae37f781f5c1",
+          "epoch": 1,
+          "scores_pct": {
+            "polyp": 93.36728064988064,
+            "edge": 65.73332187227146,
+            "wide": 88.14245305295606,
+            "polyp_point": 84.88278701321387,
+            "object": 68.1534361441927,
+            "small": 64.15537265705852,
+            "point": 43.96650610792495
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "e3cace7843e74db9c39613cb047a4a7a8e14b37c2c41af6524db56b4f773e514",
+          "tensors_sha256": {
+            "image_encoder": "45bd7b0602102960cccb15e7af56b149940623f57d6e032096c7c61e3d8851c5",
+            "mask_decoder": "8e10697e109089570765961e8eeec3401c41b4cc23cf49c17601e6307e1eba33"
+          },
+          "train_sha256": "d48b0865eca6250f3937aee21375b86fbb189b103a661eea9ec04162e8c11ba9",
+          "val_sha256": "daacae7f0498419a7afab851316fdd08f77d820b5907f58efb9a683639b09e3c",
+          "train_seconds": 752.4990370000014,
+          "peak_gib": 3.6223678588867188
+        },
+        {
+          "steps": 1000,
+          "decoder_calls": 1000,
+          "samples": {
+            "COCO_box": 150,
+            "Kvasir_box": 700,
+            "COCO_point": 150
+          },
+          "loose_changed": 175,
+          "loss_mean": 0.24045957689359784,
+          "trace_sha256": "d230805d3244d1a32dc68a187600020b8a7a673ae179f9d0ae14e55c529d2c35",
+          "order_sha256": "ac7c6371928d94ad1565a41d5728e1fb1d43b52392e1df1574e3acdd4ad9e996",
+          "epoch": 2,
+          "scores_pct": {
+            "polyp": 93.32576143478168,
+            "edge": 66.01006846237641,
+            "wide": 88.71006632236227,
+            "polyp_point": 81.97749841098754,
+            "object": 69.6098117879436,
+            "small": 65.41749831021816,
+            "point": 53.16148749655968
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "5b481225c646f9cf36c2b9764935dfb99e17771481cb2eedaa58f550ca46929a",
+          "tensors_sha256": {
+            "image_encoder": "3405b1bdb20699819855b787dd1e33b10828b0bf7820cc95ec26d7f8263036da",
+            "mask_decoder": "44e8ac298976fdd3cfe330b046889f9de0902ef20d85e60b1c18273efc80b28f"
+          },
+          "train_sha256": "8b2dd64e4c185823981ae81a886568cd9a32ca3eb42e91d77de0c099a83cc912",
+          "val_sha256": "f957d409a8a019d87bc70fd3acc4ac0261fcc9eafa2291ba2dc82b03679d1171",
+          "train_seconds": 760.5977879000129,
+          "peak_gib": 3.6223678588867188
+        },
+        {
+          "steps": 1000,
+          "decoder_calls": 1000,
+          "samples": {
+            "Kvasir_box": 700,
+            "COCO_point": 150,
+            "COCO_box": 150
+          },
+          "loose_changed": 162,
+          "loss_mean": 0.21153812972083688,
+          "trace_sha256": "47dafd2929ebd800398dc29867c6d1f18753284962a8dc4c1e0e77c32da5d198",
+          "order_sha256": "7eb5219dd4f8f4abce519a67f62f1926e9a3de4dfaca3610138856503f3bfc39",
+          "epoch": 3,
+          "scores_pct": {
+            "polyp": 93.37024151427065,
+            "edge": 66.08462216106663,
+            "wide": 89.27166743246521,
+            "polyp_point": 84.65159790855702,
+            "object": 70.54686897517755,
+            "small": 67.79926040880633,
+            "point": 53.448021140193504
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "d970fa058832c27d8769b1bcdacff1016e64233192d5954fece777a09268a670",
+          "tensors_sha256": {
+            "image_encoder": "fc33628c63bb3a0e7233efcc28c14d203da97cd856f3a038e8813e8b81aed777",
+            "mask_decoder": "4c1ed5a598f54b45bd3a2059e582a3344c6bc07a689e9d80b25af9c5091e1cc2"
+          },
+          "train_sha256": "04cab7def61a087c58a238b7c4ce90b1681ccc28133c11334e55cd8c9d6bc576",
+          "val_sha256": "5a5d377d381570a3bf88c32d8cd6f5f17aad96a69b45855c292e3d519f707f52",
+          "train_seconds": 705.8306294999784,
+          "peak_gib": 3.6223678588867188
+        }
+      ]
+    },
+    "42_joint": {
+      "status": "verified",
+      "epochs": [
+        {
+          "steps": 1000,
+          "decoder_calls": 1300,
+          "samples": {
+            "Kvasir_box": 700,
+            "COCO_both": 300
+          },
+          "loose_changed": 166,
+          "loss_mean": 0.24943702145852148,
+          "trace_sha256": "86ecfee42488ffc51110f4026916040ae9ba09d32db610f92bfaa17c9345e72e",
+          "order_sha256": "723b8656536b5ab3789129a00e30e3cf4e26d265ad4a46452505ae37f781f5c1",
+          "joint": {
+            "box_mean": 0.3541168640802304,
+            "point_mean": 0.6996687005832791,
+            "combined_mean": 0.5268927815556527
+          },
+          "epoch": 1,
+          "scores_pct": {
+            "polyp": 93.41302451338082,
+            "edge": 65.99689390186857,
+            "wide": 88.5129888137337,
+            "polyp_point": 82.89426989647815,
+            "object": 70.30092052604802,
+            "small": 67.2982767590229,
+            "point": 50.00168517701382
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "f97ffd629d5758584ab9944cf8226578f7a444dc5b79843dc8b8445cb0015f25",
+          "tensors_sha256": {
+            "image_encoder": "5060495641c3a7f53de93a3b4ad2bbd80f895d967677775268f08cc18d28137e",
+            "mask_decoder": "b6cdcf73af225a7d5c814d9c297fe57a238007562d1704da1c32ad4a942bcdb8"
+          },
+          "train_sha256": "3ba0e318b9fc461f2e8e0f194569dd7bf18ce400c4e96a908cc74e07c9207cb3",
+          "val_sha256": "f198538b4b4751b96a7eefb2a61dfd4d62c669fcbd006b1cb01c9a36906cd46b",
+          "train_seconds": 702.4053211000282,
+          "peak_gib": 3.6223678588867188
+        },
+        {
+          "steps": 1000,
+          "decoder_calls": 1300,
+          "samples": {
+            "COCO_both": 300,
+            "Kvasir_box": 700
+          },
+          "loose_changed": 175,
+          "loss_mean": 0.21550191877037286,
+          "trace_sha256": "eabd0b4af298086909f3b564c4147c95cabcae1d5064a033638bda5f5b4d524b",
+          "order_sha256": "ac7c6371928d94ad1565a41d5728e1fb1d43b52392e1df1574e3acdd4ad9e996",
+          "joint": {
+            "box_mean": 0.3086388323393961,
+            "point_mean": 0.529004138795038,
+            "combined_mean": 0.4188214866941174
+          },
+          "epoch": 2,
+          "scores_pct": {
+            "polyp": 93.47416830372902,
+            "edge": 66.32283879207056,
+            "wide": 88.70763356660929,
+            "polyp_point": 84.17840392006472,
+            "object": 71.46574423310855,
+            "small": 68.31674170667392,
+            "point": 55.32767481195613
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "0b83a5218710e18a7b8bc18f6ab3fb15b43607e8fec174ea67af14276f1eee22",
+          "tensors_sha256": {
+            "image_encoder": "532458186e1a25497047baa31cc9855d74e6d6b3c5212eb681b40a0079cb8f87",
+            "mask_decoder": "97c06a00b364c887bd4a2f3cc43cab155da78c14ff3a689dd1c026e33c881610"
+          },
+          "train_sha256": "09a24536d325d53ee2b6b4445a5a127068b2c1a3027936bdd3fa236150ae063d",
+          "val_sha256": "b5391a1826045aaca1a8149b0acde4ca9f735f2edd064eea9d72dab9a287025b",
+          "train_seconds": 705.5162129999371,
+          "peak_gib": 3.6223678588867188
+        },
+        {
+          "steps": 1000,
+          "decoder_calls": 1300,
+          "samples": {
+            "Kvasir_box": 700,
+            "COCO_both": 300
+          },
+          "loose_changed": 162,
+          "loss_mean": 0.1952929079104215,
+          "trace_sha256": "7195562abc32c4e3e01d096cd900f5c7269c080b48a62acfe6ab9c0c23721514",
+          "order_sha256": "7eb5219dd4f8f4abce519a67f62f1926e9a3de4dfaca3610138856503f3bfc39",
+          "joint": {
+            "box_mean": 0.278922944329679,
+            "point_mean": 0.45476336336384215,
+            "combined_mean": 0.3668431526174148
+          },
+          "epoch": 3,
+          "scores_pct": {
+            "polyp": 93.38400177987079,
+            "edge": 66.24699097332334,
+            "wide": 89.17089024210165,
+            "polyp_point": 85.73938485645672,
+            "object": 72.12285190347411,
+            "small": 69.91640375180891,
+            "point": 52.42100755604103
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "430198fb0d457b3b0cf063e7d78968ad4703bdf996c1dc60b6ae47532e98b104",
+          "tensors_sha256": {
+            "image_encoder": "ebb0980fdd99b43f8e7d65425f109f47b3a270d2ea28c61ad234d20f120470db",
+            "mask_decoder": "a6251837f2bfb8f2ae289f1a6b035741198143d2d9fa55af66e5451b4c85d9f8"
+          },
+          "train_sha256": "ce8e6aa2a9479f6cd347ed383534c7ef222724ddecd6234dc68282b2791b7ece",
+          "val_sha256": "6757f3b4f39d3141067f8c1544603cf3b2e700e29d9932a186f668256213d0bd",
+          "train_seconds": 708.2316556000151,
+          "peak_gib": 3.6223678588867188
+        }
+      ]
+    },
+    "2026_normal": {
+      "status": "verified",
+      "epochs": [
+        {
+          "steps": 1000,
+          "decoder_calls": 1000,
+          "samples": {
+            "Kvasir_box": 700,
+            "COCO_box": 300
+          },
+          "loose_changed": 0,
+          "loss_mean": 0.1868734183628112,
+          "trace_sha256": "8c05d35acfa606c0a99bf0d9e46566fa4f79a0f03d80bd584cc3f7d0b63766f7",
+          "order_sha256": "ab1059a3deebcc3c7496430f76a4334a35a7c0e4af2333c86515766f7e781548",
+          "epoch": 1,
+          "scores_pct": {
+            "polyp": 93.51423859128974,
+            "edge": 66.08579839353914,
+            "wide": 88.11220804729605,
+            "polyp_point": 67.60828463002817,
+            "object": 69.95761278909812,
+            "small": 66.86155462264203,
+            "point": 41.2035976841148
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "8ee2298a3e12e4a9b1da225cd26d999007d373e69821f7b929d12f60bf6aafbc",
+          "tensors_sha256": {
+            "image_encoder": "dc2e19d61670cdc2b360ce5b9934ebe7340d3ba935419a3ccf4e4567e33d6029",
+            "mask_decoder": "b66864cf7a5ff9637c842c20ea8ba29ee84e20da5a2a01ccceabebc55742999d"
+          },
+          "train_sha256": "774faedc45d20e9af802c47b5ec492fc7d3805c63766ea5d58a309f82a0a4464",
+          "val_sha256": "cc787eec7b933b988a3f3e3c11f69aef9e2407bf9b12051fd0309a6dd9e5ce39",
+          "train_seconds": 676.41313729994,
+          "peak_gib": 3.6223678588867188
+        },
+        {
+          "steps": 1000,
+          "decoder_calls": 1000,
+          "samples": {
+            "Kvasir_box": 700,
+            "COCO_box": 300
+          },
+          "loose_changed": 0,
+          "loss_mean": 0.16568028159439563,
+          "trace_sha256": "7f26df4ca3e317ae238af88d01434298e54f9102c9467af55eb6b62b7ba28fae",
+          "order_sha256": "fabc912290251c75303eeb7353feb082e7f74223f6d81b32241ea151d1776ede",
+          "epoch": 2,
+          "scores_pct": {
+            "polyp": 93.6058713361238,
+            "edge": 66.60660480362117,
+            "wide": 87.37433775800135,
+            "polyp_point": 74.07846256628726,
+            "object": 71.48329341641231,
+            "small": 67.4361167192021,
+            "point": 41.21907149675651
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "dea37dbad342d58dcbfabbaf155405cd5a2ea7740cc49f4da2e27e194c111a38",
+          "tensors_sha256": {
+            "image_encoder": "40eb816fb26d0c730f339b04e0f816a98d652c2a8330ea9dfaa19551d7e2b9e3",
+            "mask_decoder": "3f79c3c6385b7985b1b108d0d104e851f027a0bd8606d3819bcaccbf955d18f6"
+          },
+          "train_sha256": "5adc99ec8b601566f19ca7a367e77e90763286c315d02e7d2509bbc98d8e68a4",
+          "val_sha256": "7295b5191ba02822f5f232f3f8ae0719d5788cf5f84fdc5434d04042bd8bfd1a",
+          "train_seconds": 676.3196394999977,
+          "peak_gib": 3.6223678588867188
+        },
+        {
+          "steps": 1000,
+          "decoder_calls": 1000,
+          "samples": {
+            "Kvasir_box": 700,
+            "COCO_box": 300
+          },
+          "loose_changed": 0,
+          "loss_mean": 0.1527791232112795,
+          "trace_sha256": "6c2ad3838182bde445056452ce575e8f32f423cec8e93dc8bcf8f47941e40abf",
+          "order_sha256": "8732f84b51ba480c6bb5a4020f610353d5dd83efc78b2396c748e2167e81cf76",
+          "epoch": 3,
+          "scores_pct": {
+            "polyp": 93.3712847063069,
+            "edge": 65.50151786486298,
+            "wide": 84.67820715906798,
+            "polyp_point": 74.83812113873857,
+            "object": 72.90458604925209,
+            "small": 69.92541480120856,
+            "point": 42.65814033101757
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "aacb21f8e5c42f3b07c453e36a002dc70860081efd69ead67911eea32951ac79",
+          "tensors_sha256": {
+            "image_encoder": "4282b915575146975a77baf44523cbf657e40bc41d9f88f1e226538422b28c91",
+            "mask_decoder": "be1b52e54e8d58dfb2519304fcde983fd3fc39bac5a5ada044847ccd1c66463c"
+          },
+          "train_sha256": "7805e5adcf4fbb7a62297b298a1926db92fba10b1a4a47c5c7184361cd9a39f3",
+          "val_sha256": "46bd93d60424537ead9c2946f8b58f76ed1bf025de3595727d7db357236e6ad8",
+          "train_seconds": 680.7332256999798,
+          "peak_gib": 3.6223678588867188
+        }
+      ]
+    },
+    "2026_boxes": {
+      "status": "verified",
+      "epochs": [
+        {
+          "steps": 1000,
+          "decoder_calls": 1000,
+          "samples": {
+            "Kvasir_box": 700,
+            "COCO_box": 300
+          },
+          "loose_changed": 191,
+          "loss_mean": 0.19849160607904195,
+          "trace_sha256": "845699651bdc193a98fe17c16fed6a72a164247d719b20818113e7ceb93249d7",
+          "order_sha256": "ab1059a3deebcc3c7496430f76a4334a35a7c0e4af2333c86515766f7e781548",
+          "epoch": 1,
+          "scores_pct": {
+            "polyp": 93.16124846080125,
+            "edge": 65.30397875194471,
+            "wide": 89.3769571656743,
+            "polyp_point": 66.73342091416347,
+            "object": 69.7308400260875,
+            "small": 67.34885095607869,
+            "point": 40.76919308723774
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "7481f3619cb186d9953b68e5f6d72d1b29376cc9a382f572af7fe5b8f48adc49",
+          "tensors_sha256": {
+            "image_encoder": "577f90e8aca66e401f189f0d8ed3665d2f4589113201142ae3f592d7870c74ce",
+            "mask_decoder": "6ffbc30a0d58df1a9ea941a186daf677199a42559a01ea558d957af86c7228db"
+          },
+          "train_sha256": "bb8ab8bff4a370d175842ae135f923629ffd588c98a7d2a0b99094f16e513b80",
+          "val_sha256": "4e04999da516d5aebbf5707b9aca07638c3a9a60c59b276dcb865ed3ce118aae",
+          "train_seconds": 688.8998679000651,
+          "peak_gib": 3.6223678588867188
+        },
+        {
+          "steps": 1000,
+          "decoder_calls": 1000,
+          "samples": {
+            "Kvasir_box": 700,
+            "COCO_box": 300
+          },
+          "loose_changed": 170,
+          "loss_mean": 0.1771841856688261,
+          "trace_sha256": "8a22868569f0067d54d6ab2ab202a022e83d1a102bf429acd14122aded425c3e",
+          "order_sha256": "fabc912290251c75303eeb7353feb082e7f74223f6d81b32241ea151d1776ede",
+          "epoch": 2,
+          "scores_pct": {
+            "polyp": 93.51355012797296,
+            "edge": 66.37192249173695,
+            "wide": 89.24702077119056,
+            "polyp_point": 73.74205821250416,
+            "object": 71.45697778773086,
+            "small": 68.3910378000545,
+            "point": 42.94964494047229
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "df22d2741449bbfb3a01ba1eb1effe10da38457f0465cc991e3dd7db3b2bd28a",
+          "tensors_sha256": {
+            "image_encoder": "f5450617934793b4d2e8f0cbc67e49376ef6d608d2e6089608ddf9c4fe716f70",
+            "mask_decoder": "6d15d9cdf5e09bf7717c3f9573389c051f665f75d4772328c439e3c5f0eb356b"
+          },
+          "train_sha256": "f17fbf58dc47d00a607a3429a453237b8f112574ed508d7cc481b9d0c4a91465",
+          "val_sha256": "bce2518ab38e511b9e164bc68ea3fb0e86f05574be634650ba38708b6dcd75c1",
+          "train_seconds": 684.6475321999751,
+          "peak_gib": 3.6223678588867188
+        },
+        {
+          "steps": 1000,
+          "decoder_calls": 1000,
+          "samples": {
+            "Kvasir_box": 700,
+            "COCO_box": 300
+          },
+          "loose_changed": 175,
+          "loss_mean": 0.1647709220740944,
+          "trace_sha256": "b173b545bdad83ff1ae00488170a521edd59b5eb39abdfa3cbc4ea92d12ce03d",
+          "order_sha256": "8732f84b51ba480c6bb5a4020f610353d5dd83efc78b2396c748e2167e81cf76",
+          "epoch": 3,
+          "scores_pct": {
+            "polyp": 93.61023905192164,
+            "edge": 66.77153003874857,
+            "wide": 87.31880383625517,
+            "polyp_point": 74.15109271360329,
+            "object": 72.5323425890022,
+            "small": 69.27172023673042,
+            "point": 42.464638906462184
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "38695c5429dfc5cb9daeb5d31624ff911d5b4305fea7dda4e77aa3c04ad59e0d",
+          "tensors_sha256": {
+            "image_encoder": "9fae5a3509f73a0e8d3df52406dcc386a26de88d000729f80c4e4ff536dba177",
+            "mask_decoder": "52e17de3619117f48dbe3f54af6f7095ae9f653ca91942765b1e68d00ad62cf9"
+          },
+          "train_sha256": "073eb86014670f08c097ccf044e421b65699781731edca46efd81237d8cc05e8",
+          "val_sha256": "93cf4f7554c1a864ef7278212e933de7b0d1a5381c72eedb1eb4935331c1dccb",
+          "train_seconds": 689.8564125000266,
+          "peak_gib": 3.6223678588867188
+        }
+      ]
+    },
+    "2026_mixed": {
+      "status": "verified",
+      "epochs": [
+        {
+          "steps": 1000,
+          "decoder_calls": 1000,
+          "samples": {
+            "Kvasir_box": 700,
+            "COCO_box": 150,
+            "COCO_point": 150
+          },
+          "loose_changed": 191,
+          "loss_mean": 0.2683831307739019,
+          "trace_sha256": "e6a3d6517240723417b2eafe33ddec1bf7b8a900b173a142248487c2e6eb0b92",
+          "order_sha256": "ab1059a3deebcc3c7496430f76a4334a35a7c0e4af2333c86515766f7e781548",
+          "epoch": 1,
+          "scores_pct": {
+            "polyp": 93.01666341054474,
+            "edge": 64.62106105219144,
+            "wide": 89.44119718156507,
+            "polyp_point": 72.51047071431914,
+            "object": 66.49337640041064,
+            "small": 63.881925437308674,
+            "point": 49.544791959604645
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "2bcdf3ea86fbb20f42350cd6931a9e5dd2fd97b224674994b1399db81cd7efcd",
+          "tensors_sha256": {
+            "image_encoder": "601b05d244b4564a736b27d57267a1c40524a6f9361d5dbc2250581c44b7d2c0",
+            "mask_decoder": "4fa109fbfc48251f234f443e00c68a81e51d19f9be3eb7ef887f16903775002d"
+          },
+          "train_sha256": "15b9609c05a680a013ba4cbccfe42ceef70d4de473a73a83b7e4304f1fb4b0e0",
+          "val_sha256": "1c4347d5aaf787aca69077c222f26707ae58f856a190cd75427a242b529bd35d",
+          "train_seconds": 691.1046509000007,
+          "peak_gib": 3.6223678588867188
+        },
+        {
+          "steps": 1000,
+          "decoder_calls": 1000,
+          "samples": {
+            "Kvasir_box": 700,
+            "COCO_box": 150,
+            "COCO_point": 150
+          },
+          "loose_changed": 170,
+          "loss_mean": 0.22747399017587305,
+          "trace_sha256": "65fd8b3ba35bec367c5f755194a62ba30e91d085ee2ee087a4437d3bdb2b691a",
+          "order_sha256": "fabc912290251c75303eeb7353feb082e7f74223f6d81b32241ea151d1776ede",
+          "epoch": 2,
+          "scores_pct": {
+            "polyp": 93.34442576692129,
+            "edge": 66.04482208385237,
+            "wide": 88.90747469085323,
+            "polyp_point": 79.59842246455844,
+            "object": 70.13022285187928,
+            "small": 66.67895718635386,
+            "point": 51.24364339659754
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "078e0d8db874b3a3d1a0d7f40118a5820d97da0671f3ab70b18a1286a147b799",
+          "tensors_sha256": {
+            "image_encoder": "eab2fe9b0d15740b121d5952d0d3c9e74c56cfc6d9d370aabb7a1d89450f6923",
+            "mask_decoder": "b2887f1808988239a111dd21d6983c5f063302b424bdd65a669721f5e2bd47bf"
+          },
+          "train_sha256": "b7b3a971a10ce295a3aebc1d5792e0d043040d4ea21c9e4fc579e3837dd5fe36",
+          "val_sha256": "e881d7df165a2cc6b899cde567048c58aed95eeb6f540789447705b649b3869c",
+          "train_seconds": 700.7488962999778,
+          "peak_gib": 3.6223678588867188
+        },
+        {
+          "steps": 1000,
+          "decoder_calls": 1000,
+          "samples": {
+            "Kvasir_box": 700,
+            "COCO_point": 150,
+            "COCO_box": 150
+          },
+          "loose_changed": 175,
+          "loss_mean": 0.21930665746890007,
+          "trace_sha256": "44c6105af31ab72b592cf28b85d27d2a6024415830fd89dd36cd52ac080c3359",
+          "order_sha256": "8732f84b51ba480c6bb5a4020f610353d5dd83efc78b2396c748e2167e81cf76",
+          "epoch": 3,
+          "scores_pct": {
+            "polyp": 93.27198819122091,
+            "edge": 66.08214696006462,
+            "wide": 88.49312902065428,
+            "polyp_point": 86.62928808421816,
+            "object": 71.25691642692907,
+            "small": 67.65917805035681,
+            "point": 51.15921506288361
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "ff5f83672c581140ae6d4984d6f0515e422b833eca5df7ce0367d5ad0264bdf3",
+          "tensors_sha256": {
+            "image_encoder": "36982f6ebe2584eabd64e279741c0e073fa76a7135090be987ecbcb96b96f923",
+            "mask_decoder": "bf9981ab893eda0b1a4c2f64327f479ccb699c49efe072c96740b980f1e52e66"
+          },
+          "train_sha256": "2e148849962c9a7ad979d9d0adcd818b6e11d6c3be26121ac107c87002a4f179",
+          "val_sha256": "ef5bc98bb88854504bd0e4cfad83eb234e4c451b0f3eb69d2cee774f0990c8ee",
+          "train_seconds": 700.8050696999999,
+          "peak_gib": 3.6223678588867188
+        }
+      ]
+    },
+    "2026_joint": {
+      "status": "verified",
+      "epochs": [
+        {
+          "steps": 1000,
+          "decoder_calls": 1300,
+          "samples": {
+            "Kvasir_box": 700,
+            "COCO_both": 300
+          },
+          "loose_changed": 191,
+          "loss_mean": 0.25491890122555194,
+          "trace_sha256": "753474f3878b7be816ab83a75d4ecd159c186237de49332e14ba71093a77da72",
+          "order_sha256": "ab1059a3deebcc3c7496430f76a4334a35a7c0e4af2333c86515766f7e781548",
+          "joint": {
+            "box_mean": 0.36767184143265086,
+            "point_mean": 0.7084356978784004,
+            "combined_mean": 0.5380537691836556
+          },
+          "epoch": 1,
+          "scores_pct": {
+            "polyp": 93.14371160082261,
+            "edge": 65.34690869517496,
+            "wide": 89.52333399920201,
+            "polyp_point": 79.72477156930627,
+            "object": 68.72332704294098,
+            "small": 67.16536440011694,
+            "point": 49.67018282744419
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "9cfd90a1b66fe2dd59d834890ee76a100ff3bf3638967cc68237a127a5f0bbaf",
+          "tensors_sha256": {
+            "image_encoder": "c40aaa2d284cd68d001e0ad751994f2c58917b4e5013a0ec69fe3d942ce2b14a",
+            "mask_decoder": "1cb7e31e1bff10d1a14fda15e0b5281b34eaec9bcce95098e8af17dab8599ea4"
+          },
+          "train_sha256": "7e41ce126ce618527f4876bc62c5677a0ee2073e9b96c0c6f0f4df0bb08fb7ad",
+          "val_sha256": "2d99a244f9d08a088c8597bd7eb475400e20663a5f58dd17681fb04a54f9dc5d",
+          "train_seconds": 689.808649100014,
+          "peak_gib": 3.6223678588867188
+        },
+        {
+          "steps": 1000,
+          "decoder_calls": 1300,
+          "samples": {
+            "Kvasir_box": 700,
+            "COCO_both": 300
+          },
+          "loose_changed": 170,
+          "loss_mean": 0.21716372411325574,
+          "trace_sha256": "24df5e11211e3d900c040c229b591161b87b4ba1ae05b214e2b6575157081e75",
+          "order_sha256": "fabc912290251c75303eeb7353feb082e7f74223f6d81b32241ea151d1776ede",
+          "joint": {
+            "box_mean": 0.3152413315077623,
+            "point_mean": 0.5321018667270739,
+            "combined_mean": 0.4236715985710422
+          },
+          "epoch": 2,
+          "scores_pct": {
+            "polyp": 93.33064627784043,
+            "edge": 66.04111689354002,
+            "wide": 89.1849800353281,
+            "polyp_point": 79.39964509239871,
+            "object": 70.7629062971518,
+            "small": 67.70496476667155,
+            "point": 54.11535187054612
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "95e81f937dc897af86f41288ccafa24b0220975e962f9b87197fa7199b5abed6",
+          "tensors_sha256": {
+            "image_encoder": "604f163d8ad904c477b633f504813691cb9ef6a962fee7a0af4a2c3f1f86dd93",
+            "mask_decoder": "dacb6fddaaacedb918782b422206e035fdf7da3b921f80dc0bf9dadd6b5e5997"
+          },
+          "train_sha256": "b435128b28b3e2b0bc0da4958206c4751b063c1317b71dd93c408b8f5588b416",
+          "val_sha256": "5adbf972009caa5c10819d3f7dbea491b9b7269c018e8aba96efe01a6898725e",
+          "train_seconds": 685.866202400066,
+          "peak_gib": 3.6223678588867188
+        },
+        {
+          "steps": 1000,
+          "decoder_calls": 1300,
+          "samples": {
+            "Kvasir_box": 700,
+            "COCO_both": 300
+          },
+          "loose_changed": 175,
+          "loss_mean": 0.20296320702508092,
+          "trace_sha256": "c75cde16fb572126251e544be595dc6c2fabe8994e8bf3fc1c50dd38b2c3e3e0",
+          "order_sha256": "8732f84b51ba480c6bb5a4020f610353d5dd83efc78b2396c748e2167e81cf76",
+          "joint": {
+            "box_mean": 0.2854970458708703,
+            "point_mean": 0.4867566039909919,
+            "combined_mean": 0.38612682494024436
+          },
+          "epoch": 3,
+          "scores_pct": {
+            "polyp": 93.53212080452192,
+            "edge": 66.52281009264388,
+            "wide": 88.11899195031309,
+            "polyp_point": 85.98728031482361,
+            "object": 71.56362340450319,
+            "small": 68.00500440281517,
+            "point": 55.52283771287462
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "55ba354ac2fc92306ada6dc19536157eda6c29d2c53c32a7d80a97d024b157be",
+          "tensors_sha256": {
+            "image_encoder": "4ce50ca7e7d16f6ae20d35aecc7ffd38dac2bb4b341efe85d7ef201b0795a0c0",
+            "mask_decoder": "d3b16cecbdd934e3b6a6379dcceb73b3739332f882badd8cd1df0da1624d3913"
+          },
+          "train_sha256": "4bbe1efd0b5fc488d60a3fb43ee272bf2dcc47e8138894536d96ce0148f41906",
+          "val_sha256": "fecadcde103422925c6a1576af9581a0e16abf1b8c3db5d1dcb61446725d3c6f",
+          "train_seconds": 694.8692428999348,
+          "peak_gib": 3.6223678588867188
+        }
+      ]
+    },
+    "3407_normal": {
+      "status": "verified",
+      "epochs": [
+        {
+          "steps": 1000,
+          "decoder_calls": 1000,
+          "samples": {
+            "Kvasir_box": 700,
+            "COCO_box": 300
+          },
+          "loose_changed": 0,
+          "loss_mean": 0.19120297900028527,
+          "trace_sha256": "e3710d573d65ff6b4b1b1c9a0bd7a9cdffc39eaaf3ea18a9887d1f7534fa249e",
+          "order_sha256": "6915f762a6c8629c1b91157ffe13f727dc2c7ada4b3210de220ae151d263678f",
+          "epoch": 1,
+          "scores_pct": {
+            "polyp": 93.3931722925248,
+            "edge": 65.92847124808662,
+            "wide": 86.60116581073301,
+            "polyp_point": 78.30891359454566,
+            "object": 69.22199131819379,
+            "small": 64.65577643903052,
+            "point": 32.90234469297283
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "c75da48396f56cf2e76563a093b7ed33649a8bd521e58759d0b3415858132f84",
+          "tensors_sha256": {
+            "image_encoder": "a164e40e43a8cf67191bd49544c452f5984af88de5d872e8d5f6e9f9bc410d6c",
+            "mask_decoder": "8c3924b610ee341bb17702cc036e7e094dc3032663a0a02551700eb3fb43afa4"
+          },
+          "train_sha256": "efbff7c0c8cc0d283a61063640fa6e240d4f1607c07d9685f42b61dddbacbfc8",
+          "val_sha256": "fbee7c290ed1f2811306558345345ae1bd7ee02f1dd44a326dfe4d45759614b3",
+          "train_seconds": 672.579586799955,
+          "peak_gib": 3.6223678588867188
+        },
+        {
+          "steps": 1000,
+          "decoder_calls": 1000,
+          "samples": {
+            "COCO_box": 300,
+            "Kvasir_box": 700
+          },
+          "loose_changed": 0,
+          "loss_mean": 0.1661123870238662,
+          "trace_sha256": "25bc277d92919e7a205fc6f7212a9ca830e4e154e789f8e86548828f4cbff605",
+          "order_sha256": "280d4577a2596cdd68c554507039cf461825e9acb4dba64038c73ef4d72b36b9",
+          "epoch": 2,
+          "scores_pct": {
+            "polyp": 93.61375268193271,
+            "edge": 66.49093853744724,
+            "wide": 87.62642531648608,
+            "polyp_point": 73.06756231921966,
+            "object": 71.34337737677183,
+            "small": 67.13105989090666,
+            "point": 36.0446451762849
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "f895eaf336ffbd44e5fefc15aca3020e2002bac6b456f90cdd2ea0aa7a05bcdd",
+          "tensors_sha256": {
+            "image_encoder": "4c20d28e8b9c8fb2148257df389a90a327e3e6c4ea55a7380e827ec0af00a6aa",
+            "mask_decoder": "673345aea89ea7f61c8599b07919fc5d03a915fe0d09818132cdd1461aea50a3"
+          },
+          "train_sha256": "879ceeda8cfbde0b1aa05ef3b178c565be60d04a615dac64a80d3a3d1714dfea",
+          "val_sha256": "d577096b173b5582115ef1ef44e57ee42be61fcb251db770dc9018a35d75e167",
+          "train_seconds": 690.3217646999983,
+          "peak_gib": 3.6223678588867188
+        },
+        {
+          "steps": 1000,
+          "decoder_calls": 1000,
+          "samples": {
+            "COCO_box": 300,
+            "Kvasir_box": 700
+          },
+          "loose_changed": 0,
+          "loss_mean": 0.15955871200188995,
+          "trace_sha256": "6fbe03693263725f0cb09ee43f653a327771258194c16da6796657ddd1ba15a2",
+          "order_sha256": "15dacfe1363a3fbdaa6967ebe717609bdc4872c71445cffee432b9231dbb2b55",
+          "epoch": 3,
+          "scores_pct": {
+            "polyp": 93.78314940316352,
+            "edge": 66.86189237556506,
+            "wide": 87.38411930563639,
+            "polyp_point": 68.53719057975555,
+            "object": 72.70423189756536,
+            "small": 69.32750842558791,
+            "point": 42.805799795415865
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "84bd8dca9da8c506b114c6ca21bcaa4b1685705bba0ad2ef62861bc1d9b39012",
+          "tensors_sha256": {
+            "image_encoder": "ba13fe3d27650be977ba14e4287e742e4070a25cfc25bef20138d7e62204d709",
+            "mask_decoder": "d7930e00154a50adcf96ab26911505e51681519dc33ceec4050622dcd3d626f4"
+          },
+          "train_sha256": "c5d9776c6d151aef43df3af8ffa04af57131e43ebe416ab562f6edb2386654e1",
+          "val_sha256": "9d759356834ee659ded5ee7b9c270e3ac6cf1ac5d3e9ea70538152d69c2e2b70",
+          "train_seconds": 693.2647148000542,
+          "peak_gib": 3.6223678588867188
+        }
+      ]
+    },
+    "3407_boxes": {
+      "status": "verified",
+      "epochs": [
+        {
+          "steps": 1000,
+          "decoder_calls": 1000,
+          "samples": {
+            "Kvasir_box": 700,
+            "COCO_box": 300
+          },
+          "loose_changed": 172,
+          "loss_mean": 0.2003684330303222,
+          "trace_sha256": "c2e923b0ecb8895becc83ed22890a433ca0f9ca37426dd088253562ecf6f8cab",
+          "order_sha256": "6915f762a6c8629c1b91157ffe13f727dc2c7ada4b3210de220ae151d263678f",
+          "epoch": 1,
+          "scores_pct": {
+            "polyp": 93.46667434165789,
+            "edge": 66.14657368625733,
+            "wide": 87.66241905270762,
+            "polyp_point": 76.52327160062416,
+            "object": 69.3656130687658,
+            "small": 65.16535958616996,
+            "point": 37.863589184674865
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "e7a7a1a14156bdce1ce12a6e9e6f21a17b7fb09f506d14561c1f0c36db9381cb",
+          "tensors_sha256": {
+            "image_encoder": "5bda0bd74500afb71f4b9e81d1e8a6ed0573b7c5b5a1d33b7aeacaec3d1a30c5",
+            "mask_decoder": "1ac88482a5ef9484e25237aa4cd1666fc771a68ec59492a53349af7a0a2ef80b"
+          },
+          "train_sha256": "09e1a82662a87796dbe71802297a1efad8c0dbde85ace89d2919d16e8fb0d1d1",
+          "val_sha256": "878ff9128e7fd237ff38225ce09552d424968c7a2f4173c13cbfeee5181ec5f6",
+          "train_seconds": 674.183349500061,
+          "peak_gib": 3.6223678588867188
+        },
+        {
+          "steps": 1000,
+          "decoder_calls": 1000,
+          "samples": {
+            "COCO_box": 300,
+            "Kvasir_box": 700
+          },
+          "loose_changed": 186,
+          "loss_mean": 0.17846631720475853,
+          "trace_sha256": "6a7937c5ce369d4672ec1c2185cc8d369fc0c5e4f016a8bac7c6f3850a5cbb62",
+          "order_sha256": "280d4577a2596cdd68c554507039cf461825e9acb4dba64038c73ef4d72b36b9",
+          "epoch": 2,
+          "scores_pct": {
+            "polyp": 93.59422881627762,
+            "edge": 66.50038386996408,
+            "wide": 88.85812324039682,
+            "polyp_point": 71.89503756358336,
+            "object": 70.80022830215336,
+            "small": 67.63331913584848,
+            "point": 39.88646873759284
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "67940df417fe7495de7c00ab0f877249f64aea4094a38a2785f38cd1025d3909",
+          "tensors_sha256": {
+            "image_encoder": "4fdd88088704f2818e7b98e22c2692a346508eef933b30a9954404a15a453eb2",
+            "mask_decoder": "ea06713e21797c805832073985a7c4fd2d207cab9a7ee46a203b3638fc2bbbe0"
+          },
+          "train_sha256": "24bb4281f97d1096a288b128c27a10a09a927e3aeb92c7fc390752585b604814",
+          "val_sha256": "19fddb2fd88606437571451da7164ed3ade997486bb226996f2d383708867afd",
+          "train_seconds": 669.8262766000116,
+          "peak_gib": 3.6223678588867188
+        },
+        {
+          "steps": 1000,
+          "decoder_calls": 1000,
+          "samples": {
+            "COCO_box": 300,
+            "Kvasir_box": 700
+          },
+          "loose_changed": 191,
+          "loss_mean": 0.1652767009809613,
+          "trace_sha256": "7da4a84ad5c826a9b3fccc63f8902bff0a1664917f86961d55bc4461ec48b53a",
+          "order_sha256": "15dacfe1363a3fbdaa6967ebe717609bdc4872c71445cffee432b9231dbb2b55",
+          "epoch": 3,
+          "scores_pct": {
+            "polyp": 93.64578294279879,
+            "edge": 66.66933398937805,
+            "wide": 89.25840155328471,
+            "polyp_point": 67.69496948278622,
+            "object": 72.37456729903833,
+            "small": 69.48955363243147,
+            "point": 43.28776666693482
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "20396d60b6dbb08fef7173aa9094c77619b57eb3adc6fdf9bf9f01d256aa0001",
+          "tensors_sha256": {
+            "image_encoder": "c8911212f47e41ff59e23f3f1aea52fdf843ba889d14f1da068cbb4ce472e60f",
+            "mask_decoder": "03da9760500557f5cf3a18193ddced165340fa07515f86a636c0e88f5f212114"
+          },
+          "train_sha256": "419d970e65e5de85a00bfc8f84fa6d6fd642c51e3b3fe2241912f6a2f53c7e1c",
+          "val_sha256": "8126c317f8959a96668cd7ab0d48d67410c7f930546b8a7a07ea8eb5eca3c983",
+          "train_seconds": 677.5126607000129,
+          "peak_gib": 3.6223678588867188
+        }
+      ]
+    },
+    "3407_mixed": {
+      "status": "verified",
+      "epochs": [
+        {
+          "steps": 1000,
+          "decoder_calls": 1000,
+          "samples": {
+            "Kvasir_box": 700,
+            "COCO_box": 150,
+            "COCO_point": 150
+          },
+          "loose_changed": 172,
+          "loss_mean": 0.26592594842985273,
+          "trace_sha256": "4f29e1f46546b6f27397bbe1420b91a5ee5e4601571fd65cb8576c8cad0ae5f3",
+          "order_sha256": "6915f762a6c8629c1b91157ffe13f727dc2c7ada4b3210de220ae151d263678f",
+          "epoch": 1,
+          "scores_pct": {
+            "polyp": 93.44818238528406,
+            "edge": 66.051863809574,
+            "wide": 88.51988098873186,
+            "polyp_point": 85.48433451758802,
+            "object": 68.43560001938627,
+            "small": 64.3007481531496,
+            "point": 47.115959691053376
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "64b9111e4a9e9fd3f1c5f092aeb36e27ff0e08804ebdc6596178fde356a41877",
+          "tensors_sha256": {
+            "image_encoder": "1c2e2d50657ef3a522cf20d49ee4620b85b1fcd18edf7edae3177b31702c1502",
+            "mask_decoder": "71a426e37993c7d85dfda21a7415ac5ce76bb6fb6e194892d81c7571077f8b7c"
+          },
+          "train_sha256": "576971e375b2453b0d6d22653a3b26913b62a32f9f0115912bfcd3705fd95ad5",
+          "val_sha256": "e2a394d03a332115eae937f558a9f12c51d54d5304b4c6ea6096ee7fc5058b94",
+          "train_seconds": 693.040325100068,
+          "peak_gib": 3.6223678588867188
+        },
+        {
+          "steps": 1000,
+          "decoder_calls": 1000,
+          "samples": {
+            "COCO_box": 150,
+            "Kvasir_box": 700,
+            "COCO_point": 150
+          },
+          "loose_changed": 186,
+          "loss_mean": 0.23054836466908454,
+          "trace_sha256": "b0e7e9f5b7df07b8a61f1554c401e873d035ff7caa676d6faf8e52b3ce1291b1",
+          "order_sha256": "280d4577a2596cdd68c554507039cf461825e9acb4dba64038c73ef4d72b36b9",
+          "epoch": 2,
+          "scores_pct": {
+            "polyp": 93.4355501737209,
+            "edge": 66.1287487439179,
+            "wide": 88.72319471082855,
+            "polyp_point": 72.60138578970985,
+            "object": 70.48639283856917,
+            "small": 66.66627536500268,
+            "point": 53.19204111118063
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "67477117ad6e8f5d1794f8f4809af16e84f34ae52deef3804f053314fae90697",
+          "tensors_sha256": {
+            "image_encoder": "80d8c8aa7c751497800b610a0287a330b334d25fcf8008b9c0205c46c2909e8c",
+            "mask_decoder": "19e03e22532f3b4980481f1470170e4f0a19061d30bbc7998fc5f734968e13a6"
+          },
+          "train_sha256": "9e78436e1ed11cbb9fc2ee1df19fcdd5c636aff57524b08add7b494ae4e0f5f5",
+          "val_sha256": "d0653b31db6dbaff60d8ba208157f9cc04f0864630f8696d8c643af2180e4a2f",
+          "train_seconds": 672.5745604999829,
+          "peak_gib": 3.6223678588867188
+        },
+        {
+          "steps": 1000,
+          "decoder_calls": 1000,
+          "samples": {
+            "COCO_point": 150,
+            "COCO_box": 150,
+            "Kvasir_box": 700
+          },
+          "loose_changed": 191,
+          "loss_mean": 0.21163060576841236,
+          "trace_sha256": "d11cab18f51c3c1b39518487e65270e8603c0c127cb184e91ecd379eb10fc667",
+          "order_sha256": "15dacfe1363a3fbdaa6967ebe717609bdc4872c71445cffee432b9231dbb2b55",
+          "epoch": 3,
+          "scores_pct": {
+            "polyp": 93.43160046783628,
+            "edge": 66.11391823269999,
+            "wide": 89.3663833516884,
+            "polyp_point": 85.45287063657005,
+            "object": 71.16593973548287,
+            "small": 68.19082290559528,
+            "point": 54.32216666491433
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "ba360ca14395d5fda79348c6fd8240abfb3b14101cf151d124f0dd23392d9ce3",
+          "tensors_sha256": {
+            "image_encoder": "27e8135996ba24fdc2d95699e8b2dbed0a11b2092f28a5652debf255c0708b17",
+            "mask_decoder": "08850158136ff22e549e9ab45dc4263ce9f1035bb7a600e836aef2c7a4aaa7d0"
+          },
+          "train_sha256": "9341311d66502fbe4110158b2341eefdf51a466e674dfb9c2644250aafbb3f3d",
+          "val_sha256": "a104fe07aaaa620096501c15626034c411800228c2b2f489b37dba513decc929",
+          "train_seconds": 667.7771396000171,
+          "peak_gib": 3.6223678588867188
+        }
+      ]
+    },
+    "3407_joint": {
+      "status": "verified",
+      "epochs": [
+        {
+          "steps": 1000,
+          "decoder_calls": 1300,
+          "samples": {
+            "Kvasir_box": 700,
+            "COCO_both": 300
+          },
+          "loose_changed": 172,
+          "loss_mean": 0.2552948370780796,
+          "trace_sha256": "8e2c33a2c41306757e9c36985bddfcd3eeba77ddc9a0ad3d0b5e3b8493ceca86",
+          "order_sha256": "6915f762a6c8629c1b91157ffe13f727dc2c7ada4b3210de220ae151d263678f",
+          "joint": {
+            "box_mean": 0.3694825560847918,
+            "point_mean": 0.7120325644314289,
+            "combined_mean": 0.5407575607175629
+          },
+          "epoch": 1,
+          "scores_pct": {
+            "polyp": 93.44374371187509,
+            "edge": 65.83728988951135,
+            "wide": 88.02954409948241,
+            "polyp_point": 78.97415148371593,
+            "object": 69.05578785433892,
+            "small": 64.8316181240553,
+            "point": 50.304751026559416
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "29be10152de9196878556d624b0694a478d612abd757c1b9893a75784451344c",
+          "tensors_sha256": {
+            "image_encoder": "5db531eab83648aa2541e474b30b6ba9d0ebad65a1b7ce82914d512e3503e534",
+            "mask_decoder": "0588385a69d324b6fedf1de96bb37199cd35f5a1f4261ee684e14a11d7d620f2"
+          },
+          "train_sha256": "0a5cea47a97552c09129f9dce6dd0fdaaaad700e6c18bca0e2841cd30b3b2b61",
+          "val_sha256": "426a765cc87ee17d35e2400a85fe4d20695f85bea938e23e9d36105d8384ff5c",
+          "train_seconds": 678.7023304000031,
+          "peak_gib": 3.6223678588867188
+        },
+        {
+          "steps": 1000,
+          "decoder_calls": 1300,
+          "samples": {
+            "COCO_both": 300,
+            "Kvasir_box": 700
+          },
+          "loose_changed": 186,
+          "loss_mean": 0.22288079195842148,
+          "trace_sha256": "830b945554f5b213374bfc7c7bbaabcf743b7d071414e754fb39ba9651185d41",
+          "order_sha256": "280d4577a2596cdd68c554507039cf461825e9acb4dba64038c73ef4d72b36b9",
+          "joint": {
+            "box_mean": 0.3172660498693585,
+            "point_mean": 0.5652744838843743,
+            "combined_mean": 0.441270267094175
+          },
+          "epoch": 2,
+          "scores_pct": {
+            "polyp": 93.43176111202224,
+            "edge": 66.01572433561273,
+            "wide": 88.97947931717009,
+            "polyp_point": 77.19357965882219,
+            "object": 70.5834891230743,
+            "small": 67.26832508136317,
+            "point": 52.84940025375795
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "410c3d4f0fb2ae5c5095c1bdada825927c21dd5dfd172975bb3681351bf9fd77",
+          "tensors_sha256": {
+            "image_encoder": "92b2702877f82c5fa6e4574104dfbd0cf6d25fbc7350222c9c6f9285684b537b",
+            "mask_decoder": "2368ff410443b8e9fd0ef227ab4557175d20138c834bb93b881071fb4c5d2c93"
+          },
+          "train_sha256": "b9b5b2401c67838ef47bda085b9a2a5a84b062ad22f1b8d1397a4a9ca8be2640",
+          "val_sha256": "9133641b719a3cee54d208d4c2b34bce27cba9aea9743da56f45ee65ca8fe91a",
+          "train_seconds": 684.0546275000088,
+          "peak_gib": 3.6223678588867188
+        },
+        {
+          "steps": 1000,
+          "decoder_calls": 1300,
+          "samples": {
+            "COCO_both": 300,
+            "Kvasir_box": 700
+          },
+          "loose_changed": 191,
+          "loss_mean": 0.20388565296493472,
+          "trace_sha256": "219d7296eaf7ee909e8fee6a677bfdcc453717ee2b2da38ee371cd3f2b89aa7f",
+          "order_sha256": "15dacfe1363a3fbdaa6967ebe717609bdc4872c71445cffee432b9231dbb2b55",
+          "joint": {
+            "box_mean": 0.28832051885624727,
+            "point_mean": 0.4904631212602059,
+            "combined_mean": 0.3893918222809831
+          },
+          "epoch": 3,
+          "scores_pct": {
+            "polyp": 93.37992555972619,
+            "edge": 66.20444852475202,
+            "wide": 89.58282593971796,
+            "polyp_point": 76.46134267484979,
+            "object": 71.28267283938106,
+            "small": 68.96255379844504,
+            "point": 56.04095988024371
+          },
+          "validation_rows": 1050,
+          "weights_sha256": "81779a95ec4475fb6c138064f6a587167c33073c33716af00500a13c5f816d37",
+          "tensors_sha256": {
+            "image_encoder": "2176bca7be2bcdd5c8609d258207c8022bc2c378c69348f057a85601cb7b58ae",
+            "mask_decoder": "c337af07e8f63d9ae5c29b672d597da86cb8663a95c9d9fcb779c5c0f6ad3b17"
+          },
+          "train_sha256": "81fa0bbaf5081e6c48af70c20832708a4206bf0aad7cada9ee5cdccea0cf2cfd",
+          "val_sha256": "bb11aed14fb336c30a19562154d8e819f9427485edb74cc8ff4b65ba887540dd",
+          "train_seconds": 683.0549618001096,
+          "peak_gib": 3.6223678588867188
+        }
+      ]
+    }
+  }
+}

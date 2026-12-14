@@ -1,0 +1,9 @@
+# Reference CPU checks and training stack (Python 3.11).
+# For training, install torch and torchvision with CUDA first.
+torch==2.9.1
+torchvision==0.24.1
+numpy==2.4.6
+scipy==1.17.1
+Pillow==12.3.0
+matplotlib==3.11.2
+scikit-learn==1.9.1

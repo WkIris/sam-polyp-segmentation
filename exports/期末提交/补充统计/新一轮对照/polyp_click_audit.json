@@ -1,0 +1,100 @@
+{
+  "E0": {
+    "jitter": {
+      "mean_abs_pp": 0.0002696497863520162,
+      "max_abs_pp": 0.005910346965387614,
+      "largest_image": "cju430pm2lz0y0755jkhcc3d1",
+      "over_one_pp": []
+    },
+    "point1": {
+      "mean_abs_pp": 0.00045338333945473447,
+      "max_abs_pp": 0.043676691433103265,
+      "largest_image": "cju2r2obh2bjm08553kng0rh7",
+      "over_one_pp": []
+    }
+  },
+  "E4": {
+    "jitter": {
+      "mean_abs_pp": 5.120014779598966e-05,
+      "max_abs_pp": 0.003001493162679836,
+      "largest_image": "cju7et17a2vjk0755e743npl1",
+      "over_one_pp": []
+    },
+    "point1": {
+      "mean_abs_pp": 0.00036141980849047073,
+      "max_abs_pp": 0.01050387989455781,
+      "largest_image": "cju7el6xv2k520817qxx9wdr5",
+      "over_one_pp": []
+    }
+  },
+  "loose": {
+    "jitter": {
+      "mean_abs_pp": 9.525248248376528e-06,
+      "max_abs_pp": 0.000634949998501444,
+      "largest_image": "cju2sggy13na70855tbeoqgha",
+      "over_one_pp": []
+    },
+    "point1": {
+      "mean_abs_pp": 0.00015514088487829833,
+      "max_abs_pp": 0.0029249113402768367,
+      "largest_image": "cjyzl833ndne80838pzuq6ila",
+      "over_one_pp": []
+    }
+  },
+  "boxes": {
+    "jitter": {
+      "mean_abs_pp": 0.0,
+      "max_abs_pp": 0.0,
+      "largest_image": "cju0t4oil7vzk099370nun5h9",
+      "over_one_pp": []
+    },
+    "point1": {
+      "mean_abs_pp": 0.0,
+      "max_abs_pp": 0.0,
+      "largest_image": "cju0t4oil7vzk099370nun5h9",
+      "over_one_pp": []
+    }
+  },
+  "mixed": {
+    "jitter": {
+      "mean_abs_pp": 0.0,
+      "max_abs_pp": 0.0,
+      "largest_image": "cju0t4oil7vzk099370nun5h9",
+      "over_one_pp": []
+    },
+    "point1": {
+      "mean_abs_pp": 0.0,
+      "max_abs_pp": 0.0,
+      "largest_image": "cju0t4oil7vzk099370nun5h9",
+      "over_one_pp": []
+    }
+  },
+  "mask": {
+    "jitter": {
+      "mean_abs_pp": 0.0,
+      "max_abs_pp": 0.0,
+      "largest_image": "cju0t4oil7vzk099370nun5h9",
+      "over_one_pp": []
+    },
+    "point1": {
+      "mean_abs_pp": 0.0,
+      "max_abs_pp": 0.0,
+      "largest_image": "cju0t4oil7vzk099370nun5h9",
+      "over_one_pp": []
+    }
+  },
+  "dual": {
+    "jitter": {
+      "mean_abs_pp": 0.0,
+      "max_abs_pp": 0.0,
+      "largest_image": "cju0t4oil7vzk099370nun5h9",
+      "over_one_pp": []
+    },
+    "point1": {
+      "mean_abs_pp": 0.0,
+      "max_abs_pp": 0.0,
+      "largest_image": "cju0t4oil7vzk099370nun5h9",
+      "over_one_pp": []
+    }
+  }
+}
